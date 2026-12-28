@@ -105,7 +105,9 @@ Contains modified Copernicus Sentinel data 2024.
 
 
 SPOKEN LINES
-Made with Kokoro-82M by hexgrad (Apache License 2.0), a computer voice. No real person was recorded or copied.
+Made with Pocket TTS by Kyutai (model: Creative Commons Attribution 4.0, https://kyutai.org), run with sherpa-onnx (Apache License 2.0).
+It imitates short samples, and those samples were made by two other computer voices: Kokoro-82M by hexgrad (Apache License 2.0) and
+Supertonic 3 by Supertone Inc. (code MIT, model OpenRAIL-M). No real person was recorded or copied.
 
 
 PEOPLE AND ENEMIES

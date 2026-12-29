@@ -1,11 +1,10 @@
 {
- "version": "21",
+ "version": "21.1",
  "news": [
-  "All the enemies are drawn again. They look real now, not like cartoons",
-  "Hurt somebody in the village and the police come. SWAT never stops",
-  "Shoot the tires: they pop, and the vehicle drives like it",
-  "Everybody holds the weapon they picked. Levels need far less memory",
-  "Every home has its own odd thing to find. No aiming mark while driving"
+  "Bullet marks no longer hang in the air when you shoot people",
+  "Everybody in the village can be killed now. Danny and Lenny too",
+  "The story still works out, whoever you shoot",
+  "Turning pages in the achievements no longer opens the options"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +13,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "47a1e780b84a76aac55db8c11e1da55fce10eb5be43945565c781fe435735df3",
-   "size": 3992908,
-   "at": "files/blood-sugar.47a1e780b8.pck"
+   "sha": "4f9aa61389d775fc40360fa67b37dad91e1097839696653f7252f1092417d936",
+   "size": 3998728,
+   "at": "files/blood-sugar.4f9aa61389.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -34,9 +33,9 @@
    "at": "files/die-01.988cc48b1f.pck"
   },
   "parts/die-02.pck": {
-   "sha": "a88c8dd3cf6635493d7db0055d9d66ec6e2959601455b8bc35662232df3971de",
-   "size": 14628960,
-   "at": "files/die-02.a88c8dd3cf.pck"
+   "sha": "79e49aa9cce8b981806a985e420d0753e87bd152fa40b3d1ea2a6ea34d08b1d7",
+   "size": 15336916,
+   "at": "files/die-02.79e49aa9cc.pck"
   },
   "parts/die-03.pck": {
    "sha": "675a8b613d459eed89a076dca923508d94b4053a4977a224d0d7c730bb55c2d0",
@@ -69,9 +68,9 @@
    "at": "files/die-08.4323659d71.pck"
   },
   "parts/die-09.pck": {
-   "sha": "39cfe09f311864766b0f7644f029448b1774a2aaa007fe37c5dc5f7eadb5c736",
-   "size": 5507584,
-   "at": "files/die-09.39cfe09f31.pck"
+   "sha": "48148a4886399f0aff1f68f4372f6ad902a86f6a411ef4f3f546a750a6eb1d76",
+   "size": 7603908,
+   "at": "files/die-09.48148a4886.pck"
   },
   "parts/die-10.pck": {
    "sha": "b638eeed9896b7e8d2ad7355fd9328343f35787f48efc44c147f79f2432d6939",
@@ -84,9 +83,9 @@
    "at": "files/die-11.15934da50a.pck"
   },
   "parts/die-12.pck": {
-   "sha": "d3b837dc9d82949e5b5558f5e994c51fa7772ec85aab9330f7bb9b4170e2f888",
-   "size": 1758384,
-   "at": "files/die-12.d3b837dc9d.pck"
+   "sha": "15e8620142b9043490b5a1929f561eb7cfa246ca7ba7bc1e08c38ed723ec5990",
+   "size": 2481152,
+   "at": "files/die-12.15e8620142.pck"
   },
   "parts/die-13.pck": {
    "sha": "5a46760ed2466269f865c2d4f4fb4bb236076a592530eefe55a7fd1ddb033b2c",
@@ -94,9 +93,9 @@
    "at": "files/die-13.5a46760ed2.pck"
   },
   "parts/die-14.pck": {
-   "sha": "d81a5cf7af069957683da01f1d3495566734126878493adfcb86a3e9639028a0",
-   "size": 4942516,
-   "at": "files/die-14.d81a5cf7af.pck"
+   "sha": "5e9558a42ee7d4801a61b2ac4d76283e7bfcb67e0d7c77dcdc8ba3045d93c841",
+   "size": 5678216,
+   "at": "files/die-14.5e9558a42e.pck"
   },
   "parts/die-15.pck": {
    "sha": "7ad4268af6c495af520edeec31125200683318f576023e4a9edcd3f5816e5e88",
@@ -194,9 +193,9 @@
    "at": "files/music.886dafc79c.pck"
   },
   "parts/pictures.pck": {
-   "sha": "86ed295ebbc27f345798228e9d6f036ba19cc42d3ab1075bed2ef9f88561eeef",
-   "size": 42401824,
-   "at": "files/pictures.86ed295ebb.pck"
+   "sha": "03d4b9af3963827fdfae308ab17213ef81d420aea4ca396bf045acdc3e7bd981",
+   "size": 42630944,
+   "at": "files/pictures.03d4b9af39.pck"
   },
   "parts/sounds.pck": {
    "sha": "00a1a1a8f78f775510d9b7fe1711f6a22640aa21508a9eab1ee2f7a941470856",

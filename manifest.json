@@ -1,11 +1,11 @@
 {
- "version": "20",
+ "version": "21",
  "news": [
-  "All 18 bosses now have a trick to beat them. Guns barely scratch them",
-  "Vehicles dent, smoke, burn, flip and blow up, and one can set off the next",
-  "Wrecked your truck? Fix it with the wrench, or push it back onto its wheels",
-  "Your character gives you a hint when a boss has you stuck",
-  "Everything works in co-op too"
+  "All the enemies are drawn again. They look real now, not like cartoons",
+  "Hurt somebody in the village and the police come. SWAT never stops",
+  "Shoot the tires: they pop, and the vehicle drives like it",
+  "Everybody holds the weapon they picked. Levels need far less memory",
+  "Every home has its own odd thing to find. No aiming mark while driving"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "bf00c3cd94bcf8f2c9c4a8f792614befa7c1d40fbdaa994378ef70b7807fbc61",
-   "size": 3742448,
-   "at": "files/blood-sugar.bf00c3cd94.pck"
+   "sha": "47a1e780b84a76aac55db8c11e1da55fce10eb5be43945565c781fe435735df3",
+   "size": 3992908,
+   "at": "files/blood-sugar.47a1e780b8.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -24,154 +24,154 @@
    "at": "files/blood-sugar.b82e14a837.x86_64"
   },
   "parts/die-00.pck": {
-   "sha": "67e4ba4e9272578967d6ed2643a8e38464dac404c8c3860134907c9a066d3f48",
-   "size": 18940904,
-   "at": "files/die-00.67e4ba4e92.pck"
+   "sha": "81ca24b0a7622c87e9e163a1f66a15059fa2419c2ec0c210ca8ae52770b6ca57",
+   "size": 22610024,
+   "at": "files/die-00.81ca24b0a7.pck"
   },
   "parts/die-01.pck": {
-   "sha": "6ca8aa3c8d8feb4f0cba611e8fa4621127a23c793795faf1166f802c31f3b14e",
-   "size": 16428408,
-   "at": "files/die-01.6ca8aa3c8d.pck"
+   "sha": "988cc48b1f8bd9e6ceaae7c870310825c293619c6e8b84bbfb9d6004c8539ed0",
+   "size": 21273856,
+   "at": "files/die-01.988cc48b1f.pck"
   },
   "parts/die-02.pck": {
-   "sha": "f43afc2b80af5424f24e9848be7089fde25ddff5d7b81fc1fbda57c23208c091",
-   "size": 11353232,
-   "at": "files/die-02.f43afc2b80.pck"
+   "sha": "a88c8dd3cf6635493d7db0055d9d66ec6e2959601455b8bc35662232df3971de",
+   "size": 14628960,
+   "at": "files/die-02.a88c8dd3cf.pck"
   },
   "parts/die-03.pck": {
-   "sha": "92a38cfa8c43675f89d1e856d80479ae02e21bf42b726d024b1619f97c6cd926",
-   "size": 25444692,
-   "at": "files/die-03.92a38cfa8c.pck"
+   "sha": "675a8b613d459eed89a076dca923508d94b4053a4977a224d0d7c730bb55c2d0",
+   "size": 30675508,
+   "at": "files/die-03.675a8b613d.pck"
   },
   "parts/die-04.pck": {
-   "sha": "4e41e0e9db60db024a02c7e0737dc7b2fe8e6c4ae461ca545d84d8431c52d679",
-   "size": 10903576,
-   "at": "files/die-04.4e41e0e9db.pck"
+   "sha": "04e1276eb21108fe29301c9eed805cc36a4ccc2a10123dfa4978de266b808b96",
+   "size": 11920748,
+   "at": "files/die-04.04e1276eb2.pck"
   },
   "parts/die-05.pck": {
-   "sha": "74446e92f0b121946ffbcf1809443345c01bb69f720c2743aa735c1bb679b920",
-   "size": 8047076,
-   "at": "files/die-05.74446e92f0.pck"
+   "sha": "62eb60dd190ec8659f1217d90e74083fcae9c442e8e3a72264035733d771d9fc",
+   "size": 10851988,
+   "at": "files/die-05.62eb60dd19.pck"
   },
   "parts/die-06.pck": {
-   "sha": "83d2ed650ae1dd0df54a8064dbb2ccdbf5a6c5e9d2000dffcdfc06ebeb11a6ac",
-   "size": 9710720,
-   "at": "files/die-06.83d2ed650a.pck"
+   "sha": "c40e75562824c295e222051d9f8a3d83c0adbc892e7c5b00451ba645af6823dd",
+   "size": 11658484,
+   "at": "files/die-06.c40e755628.pck"
   },
   "parts/die-07.pck": {
-   "sha": "aa1a570b78ab4e4881e730ca30459ec20dcc6a7d7cbcad35483bb19d17f16c71",
-   "size": 9041744,
-   "at": "files/die-07.aa1a570b78.pck"
+   "sha": "4818b2c06196c5ddd7afdf52a2b08cbda963c59d2b79054d68cae83cc4696c3b",
+   "size": 12018488,
+   "at": "files/die-07.4818b2c061.pck"
   },
   "parts/die-08.pck": {
-   "sha": "f684df6f0e7353d21012a8a7b93f8416cffde8a402d852065dcf53e440c17509",
-   "size": 23226100,
-   "at": "files/die-08.f684df6f0e.pck"
+   "sha": "4323659d71f20fe7dfa42944aa388efbfa58c456bd87a588a36e21efde416a41",
+   "size": 27271604,
+   "at": "files/die-08.4323659d71.pck"
   },
   "parts/die-09.pck": {
-   "sha": "d090384267773af64d716ae315eee46f3b733b34c8d21ed8f573fbd768bf5eaa",
-   "size": 4037504,
-   "at": "files/die-09.d090384267.pck"
+   "sha": "39cfe09f311864766b0f7644f029448b1774a2aaa007fe37c5dc5f7eadb5c736",
+   "size": 5507584,
+   "at": "files/die-09.39cfe09f31.pck"
   },
   "parts/die-10.pck": {
-   "sha": "a325efa6fd780b6f983b9baab8201cd9f4009a7b41150defeaf9d2946f23592e",
-   "size": 6582176,
-   "at": "files/die-10.a325efa6fd.pck"
+   "sha": "b638eeed9896b7e8d2ad7355fd9328343f35787f48efc44c147f79f2432d6939",
+   "size": 8998224,
+   "at": "files/die-10.b638eeed98.pck"
   },
   "parts/die-11.pck": {
-   "sha": "768999a8e8331107b25eab61f720dd95118ed378b2dac6b9761f14463603aeb9",
-   "size": 13268020,
-   "at": "files/die-11.768999a8e8.pck"
+   "sha": "15934da50a3c16f4e9d6d324a7fbba56074b4c7ea27d0a379a6d84cff6a5fe09",
+   "size": 17750068,
+   "at": "files/die-11.15934da50a.pck"
   },
   "parts/die-12.pck": {
-   "sha": "89f47b488a8217a1f3389f0969eb442475991456485e4c86bfc41cb4a047eb04",
-   "size": 158092,
-   "at": "files/die-12.89f47b488a.pck"
+   "sha": "d3b837dc9d82949e5b5558f5e994c51fa7772ec85aab9330f7bb9b4170e2f888",
+   "size": 1758384,
+   "at": "files/die-12.d3b837dc9d.pck"
   },
   "parts/die-13.pck": {
-   "sha": "56d9d8f0e13407f886902eb2364f5e883355ba57f4698b6a722241c0d9af957d",
-   "size": 10008808,
-   "at": "files/die-13.56d9d8f0e1.pck"
+   "sha": "5a46760ed2466269f865c2d4f4fb4bb236076a592530eefe55a7fd1ddb033b2c",
+   "size": 12941148,
+   "at": "files/die-13.5a46760ed2.pck"
   },
   "parts/die-14.pck": {
-   "sha": "c8ac8836fcc72827de901b8f04e74b4eec28bdb2487dd5876e2e0caa9761c1fe",
-   "size": 3714148,
-   "at": "files/die-14.c8ac8836fc.pck"
+   "sha": "d81a5cf7af069957683da01f1d3495566734126878493adfcb86a3e9639028a0",
+   "size": 4942516,
+   "at": "files/die-14.d81a5cf7af.pck"
   },
   "parts/die-15.pck": {
-   "sha": "1984560afb08d7956c035c54e16d0146501a19caf502be0c7f77eae4090d9206",
-   "size": 20105512,
-   "at": "files/die-15.1984560afb.pck"
+   "sha": "7ad4268af6c495af520edeec31125200683318f576023e4a9edcd3f5816e5e88",
+   "size": 24366428,
+   "at": "files/die-15.7ad4268af6.pck"
   },
   "parts/fig-00.pck": {
-   "sha": "57e10862133223248345892d2c34c1036daa5c29a3984f6987ed21f608abf0cd",
-   "size": 10574176,
-   "at": "files/fig-00.57e1086213.pck"
+   "sha": "8e9b70b856888cfeef2fbe23c2d08cc911f912a435a7c54ef84382b8a1866226",
+   "size": 12032288,
+   "at": "files/fig-00.8e9b70b856.pck"
   },
   "parts/fig-01.pck": {
-   "sha": "3d20c4a9f45369d4882292c40881e7e3ae76b3feda5307567556d174e26b2af9",
-   "size": 3650868,
-   "at": "files/fig-01.3d20c4a9f4.pck"
+   "sha": "ef0c8d8f0a09d1d40d2d5ec743fbb097d223260c769fb6a6fecc99854fa2a9d7",
+   "size": 4793844,
+   "at": "files/fig-01.ef0c8d8f0a.pck"
   },
   "parts/fig-02.pck": {
-   "sha": "2cdd5271c81eac99a4660976d598f05fd45654d46d2107c205225dfb05d2a5dc",
-   "size": 17161408,
-   "at": "files/fig-02.2cdd5271c8.pck"
+   "sha": "9da255f4c6df8e9163ddd1eb468c50ead5b2cb6a5811a6aa99cbd01c4adc3bcf",
+   "size": 38934272,
+   "at": "files/fig-02.9da255f4c6.pck"
   },
   "parts/fig-03.pck": {
-   "sha": "ae54f2882f2aff5ff53c1febc29a7141de97f27f70a288fbc827e82a6c6d621f",
-   "size": 5255272,
-   "at": "files/fig-03.ae54f2882f.pck"
+   "sha": "01ec8f7394532c8dfbb9adadc1866ab06b056c6147bb98a1dac8e873bc5da1f5",
+   "size": 6178184,
+   "at": "files/fig-03.01ec8f7394.pck"
   },
   "parts/fig-04.pck": {
-   "sha": "769d0f2908803e45a0b64c6a2f945e81631f3c7e0fbb324bc29c400f5eb61633",
-   "size": 11476104,
-   "at": "files/fig-04.769d0f2908.pck"
+   "sha": "00628fa323d6af633d18149eb4a9614b21c8e05d04eeb16d39b47f521843884c",
+   "size": 13011048,
+   "at": "files/fig-04.00628fa323.pck"
   },
   "parts/fig-05.pck": {
-   "sha": "5e13a4ca59023279f3ee02813e58e0409516731663769a7da3d98bff076c3144",
-   "size": 6190956,
-   "at": "files/fig-05.5e13a4ca59.pck"
+   "sha": "9e9495f6842257239a2f6aa390b3bec33b426ef33f333a163ca40d0db63145ea",
+   "size": 8449752,
+   "at": "files/fig-05.9e9495f684.pck"
   },
   "parts/fig-06.pck": {
-   "sha": "9c4daef2c9eebcce8df0687611a1c0d185323535eb1e59a16266cf676f2bc153",
-   "size": 7852360,
-   "at": "files/fig-06.9c4daef2c9.pck"
+   "sha": "695d1355eacc5056cfc39e9e0afabd68d275b641d347d1d15ae5f8ce24d559a6",
+   "size": 9258536,
+   "at": "files/fig-06.695d1355ea.pck"
   },
   "parts/fig-07.pck": {
-   "sha": "bce4a53bf3ff478272091c748bf05b8b5e9bc89ab18cf26728b2b3239cab03de",
-   "size": 10837956,
-   "at": "files/fig-07.bce4a53bf3.pck"
+   "sha": "300d586549d73f3b6aad888482441e9f8e4c5c9f8f57d7a0378f92c5303e91a4",
+   "size": 16287520,
+   "at": "files/fig-07.300d586549.pck"
   },
   "parts/fig-08.pck": {
-   "sha": "615be8b313f7873be2084bec1eb06d4c4dae1605cfaf7a546b031080d4c4c4fd",
-   "size": 28850944,
-   "at": "files/fig-08.615be8b313.pck"
+   "sha": "84c8d5fe7293b937e53cbb4bb5464b9f3f9433c5b4e1f13c097c4c97e7e7fbdd",
+   "size": 52320320,
+   "at": "files/fig-08.84c8d5fe72.pck"
   },
   "parts/fig-09.pck": {
-   "sha": "ad93ef677fddeae80ef737f33e6d812f64c4ad3b5096b165aa6d1eca1f62b6c8",
-   "size": 5227764,
-   "at": "files/fig-09.ad93ef677f.pck"
+   "sha": "f8e65c30d7fba58b20d7b327b8a63863813da985ac05b87dea8eca2c19d95d3e",
+   "size": 7184884,
+   "at": "files/fig-09.f8e65c30d7.pck"
   },
   "parts/fig-10.pck": {
-   "sha": "c840572c47c281ce05c5250a6fc122a65cafd36e48b29268d4bc9db84913f031",
-   "size": 11686516,
-   "at": "files/fig-10.c840572c47.pck"
+   "sha": "16db6fe0e50e36ea7e4e50567fd6692b373daf98e5ddfc2d18bfa0cf6578ae18",
+   "size": 13605524,
+   "at": "files/fig-10.16db6fe0e5.pck"
   },
   "parts/fig-11.pck": {
-   "sha": "1cc9425786a5c1ea8ad993a162b921d10963358b58aff9b13c9d345e56ecc09a",
-   "size": 30969516,
-   "at": "files/fig-11.1cc9425786.pck"
+   "sha": "7aecc55aec71a753f4d448c0940ea41e71b3d5d77c1f8ae5f5e019053bcaa7ff",
+   "size": 51438440,
+   "at": "files/fig-11.7aecc55aec.pck"
   },
   "parts/fig-12.pck": {
-   "sha": "2eb9f2a065310751f7a44ef4d5aa002fe553ebed28c80f5451fc810db67c321b",
-   "size": 27513444,
-   "at": "files/fig-12.2eb9f2a065.pck"
+   "sha": "8c555521301f85f6b089b0b3f5eeb911f78fee929e2be182206b0cfcafa6c881",
+   "size": 47742664,
+   "at": "files/fig-12.8c55552130.pck"
   },
   "parts/fig-13.pck": {
-   "sha": "88a4794e71d2fe16da72b1d61c84922bfefd2944267c702c202b011963dbfe21",
-   "size": 8395044,
-   "at": "files/fig-13.88a4794e71.pck"
+   "sha": "72bfe4e4e72364e8bf408e794c12762442e7c1abaa28c9b5deca5d1684f06e37",
+   "size": 8319908,
+   "at": "files/fig-13.72bfe4e4e7.pck"
   },
   "parts/fronts-00.pck": {
    "sha": "de3c51802d004e7124cd3c63a80fae2221a2017af4bf9b05c7e48aa526c6c952",
@@ -194,34 +194,34 @@
    "at": "files/music.886dafc79c.pck"
   },
   "parts/pictures.pck": {
-   "sha": "9b59397b6d047595a27567f9c2eb7456567ad4faa3ecfd7de6e97718287f8c9b",
-   "size": 26432744,
-   "at": "files/pictures.9b59397b6d.pck"
+   "sha": "86ed295ebbc27f345798228e9d6f036ba19cc42d3ab1075bed2ef9f88561eeef",
+   "size": 42401824,
+   "at": "files/pictures.86ed295ebb.pck"
   },
   "parts/sounds.pck": {
-   "sha": "a51771818257b02b5a5a494d8075e163d6eaecff7529ab417c2915293181343a",
-   "size": 6494880,
-   "at": "files/sounds.a517718182.pck"
+   "sha": "00a1a1a8f78f775510d9b7fe1711f6a22640aa21508a9eab1ee2f7a941470856",
+   "size": 6571964,
+   "at": "files/sounds.00a1a1a8f7.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "e0dd69bd3e8f4b45a56f6830693e420088968f29e5fdc29a49c0477c4c8a0578",
-   "size": 5221712,
-   "at": "files/voices-0.e0dd69bd3e.pck"
+   "sha": "14bc22a1a03989634b6e1d9ec4e56df2794099044a120292fae81b45fc86e580",
+   "size": 5263560,
+   "at": "files/voices-0.14bc22a1a0.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "771c8c72c3c0e6d8fadbff694f349d6097ae3ceabfd593c2877a355a419239a3",
-   "size": 6224340,
-   "at": "files/voices-1.771c8c72c3.pck"
+   "sha": "d61faf6adcdb655454d4338372dc9e0f603834b590a27996e1c320a8fef428fa",
+   "size": 6320028,
+   "at": "files/voices-1.d61faf6adc.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "38e2f06efce5a737e06068394df7d840bed87477a8b94216139bb0fb9e48269f",
-   "size": 5829068,
-   "at": "files/voices-2.38e2f06efc.pck"
+   "sha": "12891d15c51736732b58517de65c96a64231cf5ef40cf5b038277c061e0e0337",
+   "size": 5920488,
+   "at": "files/voices-2.12891d15c5.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "ebc421614e94be64ad281823f5132282fa98904ad59fa70ffeb0b1b692d87241",
-   "size": 5808200,
-   "at": "files/voices-3.ebc421614e.pck"
+   "sha": "2873baf28a9de14125eef766a4744b208edac75971f5dbfd2dd55a88a2a1bd38",
+   "size": 5933532,
+   "at": "files/voices-3.2873baf28a.pck"
   }
  }
 }

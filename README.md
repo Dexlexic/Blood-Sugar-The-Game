@@ -10,7 +10,7 @@ A retro first-person shooter set in Edgerton, Alberta. Kick ass. Count carbs.
 - **Steam Deck and Linux:** [BLOOD-SUGAR-Steam-Deck.zip](https://github.com/Dexlexic/Blood-Sugar-The-Game/raw/main/download/BLOOD-SUGAR-Steam-Deck.zip) (29 MB)
   Extract it, open `BLOOD SUGAR.sh`, then press GET THE GAME. `HOW TO PLAY.txt` inside explains how to add it to Steam.
 
-GET THE GAME fetches the game itself, about 500 MB, once. After that the launcher only fetches what is new.
+GET THE GAME fetches the game itself, about 650 MB, once. After that the launcher only fetches what is new.
 
 ## What is on this page
 

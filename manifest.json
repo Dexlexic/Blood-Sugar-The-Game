@@ -1,11 +1,11 @@
 {
- "version": "21.2",
+ "version": "22",
  "news": [
-  "Block a car and its driver gets out, complains, then starts swinging",
-  "Six golf carts to drive at the golf course",
-  "Damage changes how a vehicle drives, and a popped tire pulls to its side",
-  "Enemies fall, slide and crash into each other. Beasts and people fight",
-  "No more freeze at the first shots, and no more bent view up and down"
+  "Everybody is a real 3D model now: heroes, villagers, enemies, bosses",
+  "Levels 2 to 20 have new maps: vents, lifts, shortcuts, tight corners",
+  "Mirrors work, in every bathroom and on car and truck doors",
+  "Bosses burst into their own pieces, and arms and heads are the real ones",
+  "New lions, sabretooths, wolves and hounds with fur, manes and teeth"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,164 +14,14 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "4fca18718166667fbf418db0ffcce3e8a2bdf68d5aae508947278b2f7dc19ac0",
-   "size": 4044628,
-   "at": "files/blood-sugar.4fca187181.pck"
+   "sha": "391aa3f6286dd68a5875931ced30d99da920ce725178e0e5e270deeda4f9d558",
+   "size": 3785384,
+   "at": "files/blood-sugar.391aa3f628.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
    "size": 75827976,
    "at": "files/blood-sugar.b82e14a837.x86_64"
-  },
-  "parts/die-00.pck": {
-   "sha": "81ca24b0a7622c87e9e163a1f66a15059fa2419c2ec0c210ca8ae52770b6ca57",
-   "size": 22610024,
-   "at": "files/die-00.81ca24b0a7.pck"
-  },
-  "parts/die-01.pck": {
-   "sha": "988cc48b1f8bd9e6ceaae7c870310825c293619c6e8b84bbfb9d6004c8539ed0",
-   "size": 21273856,
-   "at": "files/die-01.988cc48b1f.pck"
-  },
-  "parts/die-02.pck": {
-   "sha": "79e49aa9cce8b981806a985e420d0753e87bd152fa40b3d1ea2a6ea34d08b1d7",
-   "size": 15336916,
-   "at": "files/die-02.79e49aa9cc.pck"
-  },
-  "parts/die-03.pck": {
-   "sha": "675a8b613d459eed89a076dca923508d94b4053a4977a224d0d7c730bb55c2d0",
-   "size": 30675508,
-   "at": "files/die-03.675a8b613d.pck"
-  },
-  "parts/die-04.pck": {
-   "sha": "4e9350b99e8fa29e0f5e3a66d4974fa92df6ec10fd910decd42a42d40f72f58c",
-   "size": 15609424,
-   "at": "files/die-04.4e9350b99e.pck"
-  },
-  "parts/die-05.pck": {
-   "sha": "62eb60dd190ec8659f1217d90e74083fcae9c442e8e3a72264035733d771d9fc",
-   "size": 10851988,
-   "at": "files/die-05.62eb60dd19.pck"
-  },
-  "parts/die-06.pck": {
-   "sha": "c40e75562824c295e222051d9f8a3d83c0adbc892e7c5b00451ba645af6823dd",
-   "size": 11658484,
-   "at": "files/die-06.c40e755628.pck"
-  },
-  "parts/die-07.pck": {
-   "sha": "4818b2c06196c5ddd7afdf52a2b08cbda963c59d2b79054d68cae83cc4696c3b",
-   "size": 12018488,
-   "at": "files/die-07.4818b2c061.pck"
-  },
-  "parts/die-08.pck": {
-   "sha": "4323659d71f20fe7dfa42944aa388efbfa58c456bd87a588a36e21efde416a41",
-   "size": 27271604,
-   "at": "files/die-08.4323659d71.pck"
-  },
-  "parts/die-09.pck": {
-   "sha": "48148a4886399f0aff1f68f4372f6ad902a86f6a411ef4f3f546a750a6eb1d76",
-   "size": 7603908,
-   "at": "files/die-09.48148a4886.pck"
-  },
-  "parts/die-10.pck": {
-   "sha": "b638eeed9896b7e8d2ad7355fd9328343f35787f48efc44c147f79f2432d6939",
-   "size": 8998224,
-   "at": "files/die-10.b638eeed98.pck"
-  },
-  "parts/die-11.pck": {
-   "sha": "15934da50a3c16f4e9d6d324a7fbba56074b4c7ea27d0a379a6d84cff6a5fe09",
-   "size": 17750068,
-   "at": "files/die-11.15934da50a.pck"
-  },
-  "parts/die-12.pck": {
-   "sha": "893a3c97d7dd0049841c1ea2557ca19bee984e36c89d748628036920adef51cf",
-   "size": 6342724,
-   "at": "files/die-12.893a3c97d7.pck"
-  },
-  "parts/die-13.pck": {
-   "sha": "5a46760ed2466269f865c2d4f4fb4bb236076a592530eefe55a7fd1ddb033b2c",
-   "size": 12941148,
-   "at": "files/die-13.5a46760ed2.pck"
-  },
-  "parts/die-14.pck": {
-   "sha": "19224f77b61e25d49094b58c84561842e692b4f74b33c0a6fadc59125c13178d",
-   "size": 9878252,
-   "at": "files/die-14.19224f77b6.pck"
-  },
-  "parts/die-15.pck": {
-   "sha": "7ad4268af6c495af520edeec31125200683318f576023e4a9edcd3f5816e5e88",
-   "size": 24366428,
-   "at": "files/die-15.7ad4268af6.pck"
-  },
-  "parts/fig-00.pck": {
-   "sha": "8e9b70b856888cfeef2fbe23c2d08cc911f912a435a7c54ef84382b8a1866226",
-   "size": 12032288,
-   "at": "files/fig-00.8e9b70b856.pck"
-  },
-  "parts/fig-01.pck": {
-   "sha": "ef0c8d8f0a09d1d40d2d5ec743fbb097d223260c769fb6a6fecc99854fa2a9d7",
-   "size": 4793844,
-   "at": "files/fig-01.ef0c8d8f0a.pck"
-  },
-  "parts/fig-02.pck": {
-   "sha": "9da255f4c6df8e9163ddd1eb468c50ead5b2cb6a5811a6aa99cbd01c4adc3bcf",
-   "size": 38934272,
-   "at": "files/fig-02.9da255f4c6.pck"
-  },
-  "parts/fig-03.pck": {
-   "sha": "01ec8f7394532c8dfbb9adadc1866ab06b056c6147bb98a1dac8e873bc5da1f5",
-   "size": 6178184,
-   "at": "files/fig-03.01ec8f7394.pck"
-  },
-  "parts/fig-04.pck": {
-   "sha": "205dbbe45ec99bee4738a6d73c19695b36cf5fdad54661e05df1fcf67d29ae03",
-   "size": 14601304,
-   "at": "files/fig-04.205dbbe45e.pck"
-  },
-  "parts/fig-05.pck": {
-   "sha": "b8a65e16a7ec16d307398f702f7704a97dc5d47d5fd93dea8aee06b072aee592",
-   "size": 10066632,
-   "at": "files/fig-05.b8a65e16a7.pck"
-  },
-  "parts/fig-06.pck": {
-   "sha": "695d1355eacc5056cfc39e9e0afabd68d275b641d347d1d15ae5f8ce24d559a6",
-   "size": 9258536,
-   "at": "files/fig-06.695d1355ea.pck"
-  },
-  "parts/fig-07.pck": {
-   "sha": "300d586549d73f3b6aad888482441e9f8e4c5c9f8f57d7a0378f92c5303e91a4",
-   "size": 16287520,
-   "at": "files/fig-07.300d586549.pck"
-  },
-  "parts/fig-08.pck": {
-   "sha": "84c8d5fe7293b937e53cbb4bb5464b9f3f9433c5b4e1f13c097c4c97e7e7fbdd",
-   "size": 52320320,
-   "at": "files/fig-08.84c8d5fe72.pck"
-  },
-  "parts/fig-09.pck": {
-   "sha": "f8e65c30d7fba58b20d7b327b8a63863813da985ac05b87dea8eca2c19d95d3e",
-   "size": 7184884,
-   "at": "files/fig-09.f8e65c30d7.pck"
-  },
-  "parts/fig-10.pck": {
-   "sha": "16db6fe0e50e36ea7e4e50567fd6692b373daf98e5ddfc2d18bfa0cf6578ae18",
-   "size": 13605524,
-   "at": "files/fig-10.16db6fe0e5.pck"
-  },
-  "parts/fig-11.pck": {
-   "sha": "4710870326cb0648283d132ff78d499efab6a2322807e3d576214d74652522d3",
-   "size": 53293080,
-   "at": "files/fig-11.4710870326.pck"
-  },
-  "parts/fig-12.pck": {
-   "sha": "8c555521301f85f6b089b0b3f5eeb911f78fee929e2be182206b0cfcafa6c881",
-   "size": 47742664,
-   "at": "files/fig-12.8c55552130.pck"
-  },
-  "parts/fig-13.pck": {
-   "sha": "72bfe4e4e72364e8bf408e794c12762442e7c1abaa28c9b5deca5d1684f06e37",
-   "size": 8319908,
-   "at": "files/fig-13.72bfe4e4e7.pck"
   },
   "parts/fronts-00.pck": {
    "sha": "de3c51802d004e7124cd3c63a80fae2221a2017af4bf9b05c7e48aa526c6c952",
@@ -193,10 +43,95 @@
    "size": 3973716,
    "at": "files/music.886dafc79c.pck"
   },
+  "parts/people-00.pck": {
+   "sha": "9e9ec47dcb7c10037c7b725b8e4458c09dfa6ce97caf83c3fea78d78bd7ba24c",
+   "size": 35798788,
+   "at": "files/people-00.9e9ec47dcb.pck"
+  },
+  "parts/people-01.pck": {
+   "sha": "21f89f0bbdea0350d558c4b417bc3c48bd539dde613931ca4bc02341b55e5522",
+   "size": 51545128,
+   "at": "files/people-01.21f89f0bbd.pck"
+  },
+  "parts/people-02.pck": {
+   "sha": "4602ed94c44f1e1bd43a83e55edc12f0260041af9a3abd7cf45e8fd69720c0b0",
+   "size": 34182696,
+   "at": "files/people-02.4602ed94c4.pck"
+  },
+  "parts/people-03.pck": {
+   "sha": "69731215a889534f6fd06fe0936c85da6646ec39e8f2f800e32c54a92547a21c",
+   "size": 51939832,
+   "at": "files/people-03.69731215a8.pck"
+  },
+  "parts/people-04.pck": {
+   "sha": "6496d4963da19e5598722c85036cdbf47d8e25cccfd6ec586671516be28b716d",
+   "size": 25646084,
+   "at": "files/people-04.6496d4963d.pck"
+  },
+  "parts/people-05.pck": {
+   "sha": "a259958e05797e54d24c395cd9fbd2a1f424258509f5f0a4361ed92bb68296cd",
+   "size": 31429384,
+   "at": "files/people-05.a259958e05.pck"
+  },
+  "parts/people-06.pck": {
+   "sha": "90344ac339304ccffb34f1e79a1c9829f890af14171da7721e744f78a0dc3a1a",
+   "size": 38275324,
+   "at": "files/people-06.90344ac339.pck"
+  },
+  "parts/people-07.pck": {
+   "sha": "82d77f1e166a89d8ad43ecac4664da885a6349be1824a2100b33ddaf86e84623",
+   "size": 34276584,
+   "at": "files/people-07.82d77f1e16.pck"
+  },
+  "parts/people-08.pck": {
+   "sha": "0c021ccf142c29ad162151132e2b662ef980ac42e8fe0335e73089f6d94e420f",
+   "size": 49708632,
+   "at": "files/people-08.0c021ccf14.pck"
+  },
+  "parts/people-09.pck": {
+   "sha": "cec523bbf83236c67673d681dada5ebf8857df854d2e859c75c185ce967ef482",
+   "size": 28445640,
+   "at": "files/people-09.cec523bbf8.pck"
+  },
+  "parts/people-10.pck": {
+   "sha": "41ced76efc837dabada0e2977af2ba3b30334f900fd9bd41f77ee3cf68fe5cc3",
+   "size": 28155496,
+   "at": "files/people-10.41ced76efc.pck"
+  },
+  "parts/people-11.pck": {
+   "sha": "2bcd0d21411d2ed11a559e26f84ff8235f80e6640c26db03134807afa1fdf1e5",
+   "size": 25885552,
+   "at": "files/people-11.2bcd0d2141.pck"
+  },
+  "parts/people-12.pck": {
+   "sha": "6cb7bfee33acad3b03acaa7396df5e8d86fa1633f6974675e7ddbd92bc713c12",
+   "size": 35166048,
+   "at": "files/people-12.6cb7bfee33.pck"
+  },
+  "parts/people-13.pck": {
+   "sha": "81c0c2adfe79b746e5fc733498812feb0729f4d049eb133624ed4c813e8f65c9",
+   "size": 34393816,
+   "at": "files/people-13.81c0c2adfe.pck"
+  },
+  "parts/people-14.pck": {
+   "sha": "30de3145dc7a62a0f52142ea6ba09cbb658f1b7b6d91504676c151ea05b91b04",
+   "size": 30706736,
+   "at": "files/people-14.30de3145dc.pck"
+  },
+  "parts/people-15.pck": {
+   "sha": "9d45461664dae29decd3da60c5e13d0962be0400ea1b9f10987c2cb21b2cf6df",
+   "size": 9892724,
+   "at": "files/people-15.9d45461664.pck"
+  },
+  "parts/people-16.pck": {
+   "sha": "198e22fd6078602b20c333853b9023a8da653ebc430702b57dc3a4ea87d838e4",
+   "size": 32381856,
+   "at": "files/people-16.198e22fd60.pck"
+  },
   "parts/pictures.pck": {
-   "sha": "64f08e56684c298073de9acdca13aa9ac0ed48e318bf03935ab4edf06a4c5993",
-   "size": 43304172,
-   "at": "files/pictures.64f08e5668.pck"
+   "sha": "7e4651bd99eb8ce0645888e5a50ce72e58bb553100b143278999a44a72ae1773",
+   "size": 24737808,
+   "at": "files/pictures.7e4651bd99.pck"
   },
   "parts/sounds.pck": {
    "sha": "00a1a1a8f78f775510d9b7fe1711f6a22640aa21508a9eab1ee2f7a941470856",

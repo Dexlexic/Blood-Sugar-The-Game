@@ -1,10 +1,11 @@
 {
- "version": "21.1",
+ "version": "21.2",
  "news": [
-  "Bullet marks no longer hang in the air when you shoot people",
-  "Everybody in the village can be killed now. Danny and Lenny too",
-  "The story still works out, whoever you shoot",
-  "Turning pages in the achievements no longer opens the options"
+  "Block a car and its driver gets out, complains, then starts swinging",
+  "Six golf carts to drive at the golf course",
+  "Damage changes how a vehicle drives, and a popped tire pulls to its side",
+  "Enemies fall, slide and crash into each other. Beasts and people fight",
+  "No more freeze at the first shots, and no more bent view up and down"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -13,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "4f9aa61389d775fc40360fa67b37dad91e1097839696653f7252f1092417d936",
-   "size": 3998728,
-   "at": "files/blood-sugar.4f9aa61389.pck"
+   "sha": "4fca18718166667fbf418db0ffcce3e8a2bdf68d5aae508947278b2f7dc19ac0",
+   "size": 4044628,
+   "at": "files/blood-sugar.4fca187181.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -43,9 +44,9 @@
    "at": "files/die-03.675a8b613d.pck"
   },
   "parts/die-04.pck": {
-   "sha": "04e1276eb21108fe29301c9eed805cc36a4ccc2a10123dfa4978de266b808b96",
-   "size": 11920748,
-   "at": "files/die-04.04e1276eb2.pck"
+   "sha": "4e9350b99e8fa29e0f5e3a66d4974fa92df6ec10fd910decd42a42d40f72f58c",
+   "size": 15609424,
+   "at": "files/die-04.4e9350b99e.pck"
   },
   "parts/die-05.pck": {
    "sha": "62eb60dd190ec8659f1217d90e74083fcae9c442e8e3a72264035733d771d9fc",
@@ -83,9 +84,9 @@
    "at": "files/die-11.15934da50a.pck"
   },
   "parts/die-12.pck": {
-   "sha": "15e8620142b9043490b5a1929f561eb7cfa246ca7ba7bc1e08c38ed723ec5990",
-   "size": 2481152,
-   "at": "files/die-12.15e8620142.pck"
+   "sha": "893a3c97d7dd0049841c1ea2557ca19bee984e36c89d748628036920adef51cf",
+   "size": 6342724,
+   "at": "files/die-12.893a3c97d7.pck"
   },
   "parts/die-13.pck": {
    "sha": "5a46760ed2466269f865c2d4f4fb4bb236076a592530eefe55a7fd1ddb033b2c",
@@ -93,9 +94,9 @@
    "at": "files/die-13.5a46760ed2.pck"
   },
   "parts/die-14.pck": {
-   "sha": "5e9558a42ee7d4801a61b2ac4d76283e7bfcb67e0d7c77dcdc8ba3045d93c841",
-   "size": 5678216,
-   "at": "files/die-14.5e9558a42e.pck"
+   "sha": "19224f77b61e25d49094b58c84561842e692b4f74b33c0a6fadc59125c13178d",
+   "size": 9878252,
+   "at": "files/die-14.19224f77b6.pck"
   },
   "parts/die-15.pck": {
    "sha": "7ad4268af6c495af520edeec31125200683318f576023e4a9edcd3f5816e5e88",
@@ -123,14 +124,14 @@
    "at": "files/fig-03.01ec8f7394.pck"
   },
   "parts/fig-04.pck": {
-   "sha": "00628fa323d6af633d18149eb4a9614b21c8e05d04eeb16d39b47f521843884c",
-   "size": 13011048,
-   "at": "files/fig-04.00628fa323.pck"
+   "sha": "205dbbe45ec99bee4738a6d73c19695b36cf5fdad54661e05df1fcf67d29ae03",
+   "size": 14601304,
+   "at": "files/fig-04.205dbbe45e.pck"
   },
   "parts/fig-05.pck": {
-   "sha": "9e9495f6842257239a2f6aa390b3bec33b426ef33f333a163ca40d0db63145ea",
-   "size": 8449752,
-   "at": "files/fig-05.9e9495f684.pck"
+   "sha": "b8a65e16a7ec16d307398f702f7704a97dc5d47d5fd93dea8aee06b072aee592",
+   "size": 10066632,
+   "at": "files/fig-05.b8a65e16a7.pck"
   },
   "parts/fig-06.pck": {
    "sha": "695d1355eacc5056cfc39e9e0afabd68d275b641d347d1d15ae5f8ce24d559a6",
@@ -158,9 +159,9 @@
    "at": "files/fig-10.16db6fe0e5.pck"
   },
   "parts/fig-11.pck": {
-   "sha": "7aecc55aec71a753f4d448c0940ea41e71b3d5d77c1f8ae5f5e019053bcaa7ff",
-   "size": 51438440,
-   "at": "files/fig-11.7aecc55aec.pck"
+   "sha": "4710870326cb0648283d132ff78d499efab6a2322807e3d576214d74652522d3",
+   "size": 53293080,
+   "at": "files/fig-11.4710870326.pck"
   },
   "parts/fig-12.pck": {
    "sha": "8c555521301f85f6b089b0b3f5eeb911f78fee929e2be182206b0cfcafa6c881",
@@ -193,9 +194,9 @@
    "at": "files/music.886dafc79c.pck"
   },
   "parts/pictures.pck": {
-   "sha": "03d4b9af3963827fdfae308ab17213ef81d420aea4ca396bf045acdc3e7bd981",
-   "size": 42630944,
-   "at": "files/pictures.03d4b9af39.pck"
+   "sha": "64f08e56684c298073de9acdca13aa9ac0ed48e318bf03935ab4edf06a4c5993",
+   "size": 43304172,
+   "at": "files/pictures.64f08e5668.pck"
   },
   "parts/sounds.pck": {
    "sha": "00a1a1a8f78f775510d9b7fe1711f6a22640aa21508a9eab1ee2f7a941470856",
@@ -203,24 +204,24 @@
    "at": "files/sounds.00a1a1a8f7.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "14bc22a1a03989634b6e1d9ec4e56df2794099044a120292fae81b45fc86e580",
-   "size": 5263560,
-   "at": "files/voices-0.14bc22a1a0.pck"
+   "sha": "0a7e2451200e37b837d3f8e6b6b1494487a58e60a0e0d05d935c871a7f70086d",
+   "size": 5340144,
+   "at": "files/voices-0.0a7e245120.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "d61faf6adcdb655454d4338372dc9e0f603834b590a27996e1c320a8fef428fa",
-   "size": 6320028,
-   "at": "files/voices-1.d61faf6adc.pck"
+   "sha": "383df484ba2b7601df27b55391053982089b251443de0230467e6fde93e93bbc",
+   "size": 6462348,
+   "at": "files/voices-1.383df484ba.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "12891d15c51736732b58517de65c96a64231cf5ef40cf5b038277c061e0e0337",
-   "size": 5920488,
-   "at": "files/voices-2.12891d15c5.pck"
+   "sha": "4922826dc82a97ae25a4f4c47365fa46e930e51c41e1758191540e568a49a1be",
+   "size": 6048984,
+   "at": "files/voices-2.4922826dc8.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "2873baf28a9de14125eef766a4744b208edac75971f5dbfd2dd55a88a2a1bd38",
-   "size": 5933532,
-   "at": "files/voices-3.2873baf28a.pck"
+   "sha": "0a15a2c7f7e7d0b7fa766442867250ff50506cc16c5a16d10deca2c8c747b7c0",
+   "size": 5994820,
+   "at": "files/voices-3.0a15a2c7f7.pck"
   }
  }
 }

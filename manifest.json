@@ -1,11 +1,10 @@
 {
- "version": "22",
+ "version": "22.1",
  "news": [
-  "Everybody is a real 3D model now: heroes, villagers, enemies, bosses",
-  "Levels 2 to 20 have new maps: vents, lifts, shortcuts, tight corners",
-  "Mirrors work, in every bathroom and on car and truck doors",
-  "Bosses burst into their own pieces, and arms and heads are the real ones",
-  "New lions, sabretooths, wolves and hounds with fur, manes and teeth"
+  "Fixed: the game closed when you talked to Justin behind the hay bales",
+  "The front door of 5135 57th is clear, no more board across it",
+  "Two drivers and the mail carrier have their proper clothes and faces",
+  "Next: better people, 3D weapons and props, driving from the seat"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +13,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "391aa3f6286dd68a5875931ced30d99da920ce725178e0e5e270deeda4f9d558",
-   "size": 3785384,
-   "at": "files/blood-sugar.391aa3f628.pck"
+   "sha": "b816c0fe1fdde6031a3e3364b6fb9d4dc3efcd5349e8d15ed48245191248bce9",
+   "size": 3785704,
+   "at": "files/blood-sugar.b816c0fe1f.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -44,9 +43,9 @@
    "at": "files/music.886dafc79c.pck"
   },
   "parts/people-00.pck": {
-   "sha": "9e9ec47dcb7c10037c7b725b8e4458c09dfa6ce97caf83c3fea78d78bd7ba24c",
-   "size": 35798788,
-   "at": "files/people-00.9e9ec47dcb.pck"
+   "sha": "6afc5d3d3b1972438152bb0932b85dd2aca587aad62b289bdd0666cef5bf93a7",
+   "size": 38398884,
+   "at": "files/people-00.6afc5d3d3b.pck"
   },
   "parts/people-01.pck": {
    "sha": "21f89f0bbdea0350d558c4b417bc3c48bd539dde613931ca4bc02341b55e5522",
@@ -99,9 +98,9 @@
    "at": "files/people-10.41ced76efc.pck"
   },
   "parts/people-11.pck": {
-   "sha": "2bcd0d21411d2ed11a559e26f84ff8235f80e6640c26db03134807afa1fdf1e5",
-   "size": 25885552,
-   "at": "files/people-11.2bcd0d2141.pck"
+   "sha": "187dc63b5a626ebd06bd371b5492b394cae3ecfcd015431c9a2437cb1ecb43cb",
+   "size": 25745616,
+   "at": "files/people-11.187dc63b5a.pck"
   },
   "parts/people-12.pck": {
    "sha": "6cb7bfee33acad3b03acaa7396df5e8d86fa1633f6974675e7ddbd92bc713c12",

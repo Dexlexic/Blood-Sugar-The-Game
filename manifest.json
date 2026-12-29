@@ -1,11 +1,11 @@
 {
- "version": "19.2",
+ "version": "20",
  "news": [
-  "Danny and Lenny finally look the way they should",
-  "The version 18 weapons are back",
-  "A new first mission: it starts by day, then a stakeout behind the hay bales",
-  "Enemies lose arms, legs and heads, and bosses come apart properly",
-  "Emotes, 49 achievements, and it runs lighter on a Steam Deck"
+  "All 18 bosses now have a trick to beat them. Guns barely scratch them",
+  "Vehicles dent, smoke, burn, flip and blow up, and one can set off the next",
+  "Wrecked your truck? Fix it with the wrench, or push it back onto its wheels",
+  "Your character gives you a hint when a boss has you stuck",
+  "Everything works in co-op too"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "2d746dd7c97db819f118f2d627d58d28763919f0725f457bbcf7de5ba16eedb2",
-   "size": 3620968,
-   "at": "files/blood-sugar.2d746dd7c9.pck"
+   "sha": "bf00c3cd94bcf8f2c9c4a8f792614befa7c1d40fbdaa994378ef70b7807fbc61",
+   "size": 3742448,
+   "at": "files/blood-sugar.bf00c3cd94.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -144,9 +144,9 @@
    "at": "files/fig-07.bce4a53bf3.pck"
   },
   "parts/fig-08.pck": {
-   "sha": "a81faa475f03ce5e386350a84e5b249be7a99a31a84f115f993c0eade5bbb75f",
-   "size": 24296960,
-   "at": "files/fig-08.a81faa475f.pck"
+   "sha": "615be8b313f7873be2084bec1eb06d4c4dae1605cfaf7a546b031080d4c4c4fd",
+   "size": 28850944,
+   "at": "files/fig-08.615be8b313.pck"
   },
   "parts/fig-09.pck": {
    "sha": "ad93ef677fddeae80ef737f33e6d812f64c4ad3b5096b165aa6d1eca1f62b6c8",
@@ -204,24 +204,24 @@
    "at": "files/sounds.a517718182.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "2b1815dba00d1c0c410b0a2b96874653fe5d47cfd0429c3282d2ad81c8a3bd65",
-   "size": 4897736,
-   "at": "files/voices-0.2b1815dba0.pck"
+   "sha": "e0dd69bd3e8f4b45a56f6830693e420088968f29e5fdc29a49c0477c4c8a0578",
+   "size": 5221712,
+   "at": "files/voices-0.e0dd69bd3e.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "18f459cf6732616f42fbe8deb73e6183d41e25b5b66794953f58221e9986a7e0",
-   "size": 5806428,
-   "at": "files/voices-1.18f459cf67.pck"
+   "sha": "771c8c72c3c0e6d8fadbff694f349d6097ae3ceabfd593c2877a355a419239a3",
+   "size": 6224340,
+   "at": "files/voices-1.771c8c72c3.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "3270573a4bbdcc7bfc8c201b78b4d88006cbad36c7184a86309abf94a8002fb9",
-   "size": 5275096,
-   "at": "files/voices-2.3270573a4b.pck"
+   "sha": "38e2f06efce5a737e06068394df7d840bed87477a8b94216139bb0fb9e48269f",
+   "size": 5829068,
+   "at": "files/voices-2.38e2f06efc.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "e45827907baedcff8f62baf82e9bb36f54063a4e13a9c16cda5beddf7de1dc50",
-   "size": 5415612,
-   "at": "files/voices-3.e45827907b.pck"
+   "sha": "ebc421614e94be64ad281823f5132282fa98904ad59fa70ffeb0b1b692d87241",
+   "size": 5808200,
+   "at": "files/voices-3.ebc421614e.pck"
   }
  }
 }

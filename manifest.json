@@ -1,11 +1,11 @@
 {
- "version": "19.1",
+ "version": "19.2",
  "news": [
+  "Danny and Lenny finally look the way they should",
   "The version 18 weapons are back",
   "A new first mission: it starts by day, then a stakeout behind the hay bales",
   "Enemies lose arms, legs and heads, and bosses come apart properly",
-  "Emotes, 49 achievements, and it runs lighter on a Steam Deck",
-  "Display options with a VHS filter, new bare hands, and new voices"
+  "Emotes, 49 achievements, and it runs lighter on a Steam Deck"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "90b6030349358d12d1b90f4130fe743fb127529feed5fcdc5e02620638781656",
+   "sha": "2d746dd7c97db819f118f2d627d58d28763919f0725f457bbcf7de5ba16eedb2",
    "size": 3620968,
-   "at": "files/blood-sugar.90b6030349.pck"
+   "at": "files/blood-sugar.2d746dd7c9.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -109,9 +109,9 @@
    "at": "files/fig-00.57e1086213.pck"
   },
   "parts/fig-01.pck": {
-   "sha": "23793f0619a466a61b373c00c8bdffb4d8611e8a38ce3f68207db2ce66c98b43",
-   "size": 3636788,
-   "at": "files/fig-01.23793f0619.pck"
+   "sha": "3d20c4a9f45369d4882292c40881e7e3ae76b3feda5307567556d174e26b2af9",
+   "size": 3650868,
+   "at": "files/fig-01.3d20c4a9f4.pck"
   },
   "parts/fig-02.pck": {
    "sha": "2cdd5271c81eac99a4660976d598f05fd45654d46d2107c205225dfb05d2a5dc",
@@ -149,9 +149,9 @@
    "at": "files/fig-08.a81faa475f.pck"
   },
   "parts/fig-09.pck": {
-   "sha": "5218de9b5a3703df0acb5c09dd39ddd3ace5b580f58daf16d442e6ad021f28b1",
-   "size": 5193556,
-   "at": "files/fig-09.5218de9b5a.pck"
+   "sha": "ad93ef677fddeae80ef737f33e6d812f64c4ad3b5096b165aa6d1eca1f62b6c8",
+   "size": 5227764,
+   "at": "files/fig-09.ad93ef677f.pck"
   },
   "parts/fig-10.pck": {
    "sha": "c840572c47c281ce05c5250a6fc122a65cafd36e48b29268d4bc9db84913f031",

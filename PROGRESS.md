@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | Plan OKed 30 December. **Level 2 done in 24.0, rebuilt as one building in 24.1**. Next: 3 to 5, a floor plan first |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors**. Next: 6 to 9 |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,39 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.2, 30 December 2026
+
+### Levels 3, 4 and 5 rebuilt as buildings with stacked floors
+
+The verdict on level 2 was good, and the wish was for several floors. These three levels are real buildings now: whole floors on top of each other, joined by stairwells, with halls that go through all of them.
+
+| Level | The place | Floors | Pictures |
+|---|---|---|---|
+| 3 | The utilities block: water, power, clean sheets and guard dogs for the lab | 3 | [floor plans](evidence/24.2-level-3-floors.png), [rooms](evidence/24.2-level-3-rooms.jpg) |
+| 4 | The test wing: chambers round a hall with the Cube, watchers above, waste and storage below | 3 | [floor plans](evidence/24.2-level-4-floors.png), [rooms](evidence/24.2-level-4-rooms.jpg) |
+| 5 | A missile silo with a computer in it. Her eye hangs in the shaft | 4 | [floor plans](evidence/24.2-level-5-floors.png), [rooms](evidence/24.2-level-5-rooms.jpg) |
+
+The map in the game shows one floor at a time and says when the goal is upstairs or downstairs: [picture](evidence/24.2-map-by-floor.jpg).
+
+| Rule | Level 3 | Level 4 | Level 5 |
+|---|---|---|---|
+| 3. Everything new is met safely first. In brackets: health lost of 100 by standing still for four seconds | PASS. Hazmat: seen from the corridor window (52). Hound: behind mesh (0). Volunteer: asleep in the stores (0) | PASS. Drone and android: behind the glass of chamber 2 (25, 37). Turret: one, facing away (0). Trooper: seen from the walkway above (34) | PASS. The eye: from the lobby window. Androids: at desks, backs turned (8). Jumper: behind the shelves (8). The Warden: from the gallery above |
+| 4. Something every 20 seconds, walked from start to exit | PASS, longest gap 17.4 s | PASS, 11.7 s | PASS, 18.3 s |
+| 6. One working machine that changes the place | PASS. Three breakers bring back the light, then a valve drains the basin and frees the door in its wall | PASS. Mirrors carry a beam across chamber 4, square by square, and open the way to Recovery | PASS. Each power cell puts out a third of her light. After the last one the eye falls down the shaft and lies there |
+| 7. Quiet stretches | PASS. Laundry, drain, crew room | PASS. Changing room, observation, scrub room | PASS. Lobby, typing room, waiting room |
+| 8. Changed when you come back | PASS. Lit, and the hall is dry | PASS. The hall goes dark once the machines are smashed | PASS. The shaft after the fall |
+| 15. Safe room and warning | PASS | PASS | PASS |
+| Nobody gets stuck, every square tried | PASS, 746 | PASS, 1180 | PASS, 1334 |
+| Enemies find you over the stairs | PASS, 11 to 19 s | PASS, 16 to 23 s | PASS, 19 to 32 s |
+| Enemies arrive out of sight | PASS | PASS | PASS |
+| The boss can be beaten by someone who knows the trick | No boss in this level | PASS, the Surgeon in 28 s | PASS, the Overseer in 24 s |
+| Two players agree on doors, machine, boss and exit | PASS | PASS | PASS |
+| A computer teammate follows over all floors | PASS | PASS | PASS |
+
+Three players were tried in level 3 only. The eye: found a player standing in the open once in 45 seconds and cost 5 health, never saw one behind a wall.
+
+Not tested: a real Windows PC, a real controller, a real Steam Deck, playing over the internet, and how it sounds. Levels 6 to 19 are still the old ones.
 
 ## 24.1, 30 December 2026
 

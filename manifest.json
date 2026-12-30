@@ -1,11 +1,11 @@
 {
- "version": "24.1",
+ "version": "24.2",
  "news": [
-  "Level 2 rebuilt from a floor plan: one real building",
-  "Reception, canteen, offices, cold store, loading dock, lorries",
-  "Upstairs is now the dispatch office, and there for a reason",
-  "Bosses: after 45 seconds the screen tells you the weak spot",
-  "Levels 3 to 19 are still the old ones. They are next"
+  "Levels 3, 4 and 5 rebuilt as real buildings with stacked floors",
+  "3: pump house, laundry, kennels, and a basin you really drain",
+  "4: the test building: three floors round the Cube",
+  "5: a missile silo, four floors deep, and an eye that looks for you",
+  "Levels 6 to 19 are still the old ones. They are next"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "ceff7caa59af9a157434e56db84ec120946e95c50e44abb9463143c02603742d",
-   "size": 5706260,
-   "at": "files/blood-sugar.ceff7caa59.pck"
+   "sha": "7eb3d6065b98d91ad22843f5030c72f597c4e88be5cca660306913891c3992dd",
+   "size": 5808800,
+   "at": "files/blood-sugar.7eb3d6065b.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",

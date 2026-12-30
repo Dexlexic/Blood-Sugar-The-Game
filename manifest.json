@@ -1,11 +1,9 @@
 {
- "version": "23",
+ "version": "23.1",
  "news": [
-  "Every person, beast and boss made again, and new deaths for all of them",
-  "3D weapons in your hands, 3D props, and C4 (key X)",
-  "Drive from the seat with V: real insides for both trucks and the Camaro",
-  "Puzzles that fit their century, and a real city in The Sugar Racket",
-  "Split level homes with hidden weapons, and a jump park in the Dunes"
+  "From the driver's seat: the steering wheel now stands at the right angle",
+  "Your hands sit on the wheel and your arms come from your side of it",
+  "Turning the wheel moves your hands, and you look into the curve"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +12,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "bb46ad12ca2a73ecf8e609d068ef67187a62a31fad0d0b285eb22dbee224c0cd",
-   "size": 4379308,
-   "at": "files/blood-sugar.bb46ad12ca.pck"
+   "sha": "fb485d51022b36d85341cbad3169bc7fecda2d7d8c22c2d3b13f37b60ca52d34",
+   "size": 4379692,
+   "at": "files/blood-sugar.fb485d5102.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",

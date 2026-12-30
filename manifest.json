@@ -1,9 +1,9 @@
 {
- "version": "23.1",
+ "version": "23.2",
  "news": [
-  "From the driver's seat: the steering wheel now stands at the right angle",
-  "Your hands sit on the wheel and your arms come from your side of it",
-  "Turning the wheel moves your hands, and you look into the curve"
+  "NEW: sprint, then crouch, and you slide. C on the keys, B on a controller",
+  "Shoot while you slide, steer a little, jump out of it",
+  "Downhill and on ice it goes further"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -12,9 +12,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "fb485d51022b36d85341cbad3169bc7fecda2d7d8c22c2d3b13f37b60ca52d34",
-   "size": 4379692,
-   "at": "files/blood-sugar.fb485d5102.pck"
+   "sha": "3a77169979672040f096ce2bb7d4e35283b087582393eb75bc51cdf7929c975e",
+   "size": 4384348,
+   "at": "files/blood-sugar.3a77169979.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -132,9 +132,9 @@
    "at": "files/pictures.fb0490f0ff.pck"
   },
   "parts/sounds.pck": {
-   "sha": "f6163084f4584cd60c14b5d254884fb416276038312d2bfa0944f85559bfcbf5",
-   "size": 6629896,
-   "at": "files/sounds.f6163084f4.pck"
+   "sha": "849da219d617918f3d455b28873761b3bd7278ed4ae49c07a30a77547419053c",
+   "size": 6716584,
+   "at": "files/sounds.849da219d6.pck"
   },
   "parts/things-0.pck": {
    "sha": "bcb114f86bf8675db5a21c0b7549e6d4d457e86cbea96fa86a52eb7ea8d30828",

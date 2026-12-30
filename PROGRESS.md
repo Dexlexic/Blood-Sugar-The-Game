@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3**. Next: 6 to 9 |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4**. Next: 10 to 12 |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,44 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.4, 30 December 2026
+
+### Levels 6 to 9 rebuilt as places somebody built, or that grew that way
+
+| Level | The place | What happened there | Pictures |
+|---|---|---|---|
+| 6 | A river valley, a dam of logs, caves where the river used to run | They dammed the river to get at the nests and took the eggs | [plan](evidence/24.4-level-6-floors.png), [pictures](evidence/24.4-level-6-rooms.jpg) |
+| 7 | A hunters' camp in a mountain pass, with a frozen lake and a hollow under it | Pruitt sold them a heater. They let their fires go out. The heater ran four days | [plan](evidence/24.4-level-7-floors.png), [pictures](evidence/24.4-level-7-rooms.jpg) |
+| 8 | A pyramid still being built: quay, yard, ramp, one shaft down the middle | The men were paid in bread, then in sweets. Now they don't stop | [plan](evidence/24.4-level-8-floors.png), [pictures](evidence/24.4-level-8-rooms.jpg) |
+| 9 | One arena: street, arcade with a wine bar and a shrine, seats above, cages below | Free samples at the gate. The crowd has not gone home since | [plan](evidence/24.4-level-9-floors.png), [pictures](evidence/24.4-level-9-rooms.jpg) |
+
+| Rule | Level 6 | Level 7 | Level 8 | Level 9 |
+|---|---|---|---|---|
+| 3. Everything new is met safely first. In brackets: health lost of 100 by standing still for four seconds | PASS. Raptor: runs along the far bank first (24). Spitters: on a shelf above the water (0) | PASS. Caveman: one alone, far out on the snow (39). Sabre tooth: walks the ledges first (0) | PASS. Mummies: up on the ledge, dragging a stone (30). Jackal: alone on the quay wall (45). Bull: behind his fence | PASS. Legionary: back turned (0). Lion: behind bars (0). Minotaur: asleep, seen from the seats |
+| Nobody attacks while you stand where you arrive (40 seconds), nor in the first steps out of it. First hit after walking out | PASS, 8.8 s | PASS, 10.6 s | PASS, 10.1 s | PASS, 13.4 s |
+| 4. Something every 20 seconds, walked from start to exit | PASS, longest gap 11.0 s | PASS, 15.7 s | PASS, 12.3 s | PASS, 15.1 s |
+| 6. One working machine that changes the place | PASS. A winch opens the dam, the river comes back and lifts the raft | PASS. A hoist with a net of stones pulls a sledge up the cliff | PASS. Mirrors bring the sun in, the stone in front of the last stair sinks | PASS. Your three neighbours push the big winch round, and the cages come down |
+| 7. Quiet stretches | PASS. Gully, burrow, last cave | PASS. Edge of the snowfield, hot spring, last cave | PASS. Boat, foreman's ledge, last room | PASS. First court, shrine, last cage |
+| 8. A ride | PASS. Raft | PASS. Sledge | PASS. Stone lift, from the open top to the bottom | PASS. Lion's cage, up into the middle of the show |
+| 8. Changed when you come back | PASS. The river bed | PASS. The ice cave | PASS. The hall of Ra | PASS. The sand, from outside, above and inside |
+| 15. Safe room and warning | PASS | PASS | PASS | PASS |
+| Nobody gets stuck, every square tried | PASS, 988 | PASS, 1142 | PASS, 1477 | PASS, 1161 |
+| Doors, tried from both sides | PASS | PASS | PASS | PASS |
+| Boss falls to his trick | PASS | PASS | PASS | PASS |
+| Saving, loading, enemies finding you, a computer teammate, two players (ride and machine included) | PASS | PASS | PASS | PASS |
+
+The first view on arriving now looks into the place, with the time ring behind you: [levels 6, 7 and 8](evidence/24.4-first-views.jpg).
+
+### Brett in Bread's own voice
+
+PASS: all 152 lines load the new recordings, first takes as they are. Three were followed through to playing inside level 9.
+
+Checked again: levels 2 to 5 from start to exit, and all their doors. All pass.
+
+Known: in level 10, still the old layout, archers find you after about 16 seconds of standing still. It gets rebuilt next. A few test splashes of blood hang slightly over an edge in level 9 (3 of 547), as in level 2.
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the sounds by ear.
 
 ## 24.3, 30 December 2026
 

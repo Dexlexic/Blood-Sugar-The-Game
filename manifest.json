@@ -1,9 +1,10 @@
 {
- "version": "23.2",
+ "version": "23.3",
  "news": [
-  "NEW: sprint, then crouch, and you slide. C on the keys, B on a controller",
-  "Shoot while you slide, steer a little, jump out of it",
-  "Downhill and on ice it goes further"
+  "NEW: a proper main menu. New Game, Options, Load Game, Help, Quit",
+  "Loading screens with a progress bar, and a poster for every level",
+  "Trucks and carts really fly off the jumps in the Dunes",
+  "Golf cart: everybody sits. Back doors and windows from inside the truck"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -12,9 +13,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "3a77169979672040f096ce2bb7d4e35283b087582393eb75bc51cdf7929c975e",
-   "size": 4384348,
-   "at": "files/blood-sugar.3a77169979.pck"
+   "sha": "ec80280bc3bdc1cb70f1fc145c191b3e37d8cdb6990e5769bd348b584aa82fd8",
+   "size": 5571888,
+   "at": "files/blood-sugar.ec80280bc3.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -127,9 +128,9 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "fb0490f0fffc9b4a7e4b63b78b1c1b77d2d672769e099426b9332f0715bb8de4",
-   "size": 33583144,
-   "at": "files/pictures.fb0490f0ff.pck"
+   "sha": "8ce6b26c74c80dcd2558ee70b3cfdc3d1e949a80f8b6c8f50db3a6d6639e7840",
+   "size": 82540640,
+   "at": "files/pictures.8ce6b26c74.pck"
   },
   "parts/sounds.pck": {
    "sha": "849da219d617918f3d455b28873761b3bd7278ed4ae49c07a30a77547419053c",
@@ -142,9 +143,9 @@
    "at": "files/things-0.bcb114f86b.pck"
   },
   "parts/things-1.pck": {
-   "sha": "5e8cc42e0deaa7c86acb023e0fd9b6eaa22e59e5ea160e15b4d4af0ea72c0820",
-   "size": 51571272,
-   "at": "files/things-1.5e8cc42e0d.pck"
+   "sha": "5078ffd5f7a8a816b6a8c5d12448c8db42f9714c35d9663e10ff723f52c95731",
+   "size": 51906120,
+   "at": "files/things-1.5078ffd5f7.pck"
   },
   "parts/things-2.pck": {
    "sha": "60dc746e3b5292955f3206369e6937793c0ceaea4e5f065d82e1612dca85ce41",
@@ -152,9 +153,9 @@
    "at": "files/things-2.60dc746e3b.pck"
   },
   "parts/things-3.pck": {
-   "sha": "81ceb665c84bcaa3156babdc7bf33133b5521d530a3d1ce555b7da6105280447",
-   "size": 52360380,
-   "at": "files/things-3.81ceb665c8.pck"
+   "sha": "a5a8da45bb4c260db1b3d9d232994e4b08d904f3a053f4581e580ca41a8eb261",
+   "size": 52431676,
+   "at": "files/things-3.a5a8da45bb.pck"
   },
   "parts/voices-0.pck": {
    "sha": "bb6a4833c079251b861a0510a2cedb7acbb53766849fdc23058cd73a6ac203d1",

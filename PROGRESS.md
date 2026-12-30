@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors**. Next: 6 to 9 |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3**. Next: 6 to 9 |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,24 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.3, 30 December 2026
+
+### Doors that fit, a valve that turns, places that tell what happened
+
+Three wishes after playing 24.2. They are now rules for every later level too.
+
+| Wish | Result | Evidence |
+|---|---|---|
+| Entrances and exits make sense visually | PASS | 14 kinds of door, chosen by what the room is for: barred gates (kennels, cells), a chain link gate (Dispatch), roller doors (stores, workshop, road tunnel), fire doors (corridors, stairs), doors with portholes and no handles (canteen, kitchen, laundry, operating room), thick doors with a long handle (cold store), hatches with a wheel (drain, goo, silo), louvred doors (plant room, generators), guards' doors with a slot, glass doors (lobbies), wood and frosted glass (offices), lift doors. Only lifts, test chambers and her own room still slide. All 75 doors tried from both sides: open, swing away from you, shut again. [Kennels, stores, kitchen](evidence/24.3-doors.jpg) |
+| The valve is round and turns | PASS | A cast wheel with five spokes. It makes two and a quarter turns in five pulls, on both machines in a two-player game, and stays turned after loading. Also: breaker levers swing down, control rods slide out, the windlass (level 11) and the steam valves (level 14) turn. [Valve](evidence/24.3-valve.jpg) |
+| Each map tells a story | Built, your eyes decide | 2: something came in a crate marked KEEP COLD and went to the canteen the way the food goes. 3: Walt switched the power off himself, and says why on every breaker. 4: number seventeen got out on a rope of sheets and lives in Storage. 5: she took over desk by desk, and one technician nearly stopped her. [Pictures](evidence/24.3-stories.jpg) |
+
+Checked again: walking levels 2 to 5 from start to exit (longest quiet gap 18.3 s), all 21 parts of the getting-stuck test, saving and loading, enemies finding you through doors, a computer teammate, and two players on levels 3 to 5. All pass.
+
+Known: in level 2, 6 of 585 test splashes of blood hang partly over an edge. That was so in 24.2 as well.
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the new door sounds by ear.
 
 ## 24.2, 30 December 2026
 

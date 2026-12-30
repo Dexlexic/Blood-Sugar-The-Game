@@ -1,11 +1,11 @@
 {
- "version": "24.2",
+ "version": "24.3",
  "news": [
-  "Levels 3, 4 and 5 rebuilt as real buildings with stacked floors",
-  "3: pump house, laundry, kennels, and a basin you really drain",
-  "4: the test building: three floors round the Cube",
-  "5: a missile silo, four floors deep, and an eye that looks for you",
-  "Levels 6 to 19 are still the old ones. They are next"
+  "Doors that fit the room: barred gates, roller doors, fire doors, hatches",
+  "A real round valve wheel that turns. Breaker levers and rods move too",
+  "Levels 2 to 5 each show what happened there before you came",
+  "Wooden doors in the old times now swing on hinges",
+  "Levels 6 to 19 still have the old layouts. 6 to 9 are next"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "7eb3d6065b98d91ad22843f5030c72f597c4e88be5cca660306913891c3992dd",
-   "size": 5808800,
-   "at": "files/blood-sugar.7eb3d6065b.pck"
+   "sha": "b0bab71e291a2aa86e6e0174b163ca2fe1a401723df8d2b36cf90438f6efafa2",
+   "size": 5852196,
+   "at": "files/blood-sugar.b0bab71e29.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -134,9 +134,9 @@
    "at": "files/pictures.8ce6b26c74.pck"
   },
   "parts/sounds.pck": {
-   "sha": "13bcc34a9e8449d7e2b9d6d63d3bd0fb0722330ec7b33e4cbf5a7694484f71f0",
-   "size": 6972356,
-   "at": "files/sounds.13bcc34a9e.pck"
+   "sha": "33b1c7b2bce8b8721e1ab6ab4f9c6431475997803b28fc148d3c14b6816bcd42",
+   "size": 7302276,
+   "at": "files/sounds.33b1c7b2bc.pck"
   },
   "parts/things-0.pck": {
    "sha": "84fd2739f72874a547c7f1057544279367eeaa949b8230255d7618c6f0a1822d",

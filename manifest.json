@@ -1,11 +1,11 @@
 {
- "version": "23.4",
+ "version": "23.5",
  "news": [
-  "The two storey houses have a real upstairs now: go up and look around",
-  "Computer players crouch, duck in a fight and slide with you",
-  "See-through corners closed on houses, trucks and in the levels",
-  "Dome building by the Oasis: whole roof back. Hay bale sky fixed",
-  "SWAT gunfire sounds like guns now, not bongos"
+  "Guns have magazines: R reloads, or X on a controller",
+  "Right mouse or LT aims. Q and E lean, or LB and RB while aiming",
+  "Moved: use is F, juice is H, second fire is the wheel click or Y",
+  "Enemies arrive out of sight. New door sounds",
+  "Blood and bullet holes no longer hang in the air past an edge"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "d97db70dc6a52fba4f66b85660cc47464c588c1e64e3a33862e061bef07cd799",
-   "size": 5587056,
-   "at": "files/blood-sugar.d97db70dc6.pck"
+   "sha": "574ee283e32c851a2f406055c6f1ba6e8f71caa5cb9a9f6de31755045f68b4c2",
+   "size": 5624444,
+   "at": "files/blood-sugar.574ee283e3.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -134,29 +134,29 @@
    "at": "files/pictures.8ce6b26c74.pck"
   },
   "parts/sounds.pck": {
-   "sha": "251d1eed5a8987d36fa8a18fb6c7a2292617919738f47d0f076a58a9c6edbbeb",
-   "size": 6676812,
-   "at": "files/sounds.251d1eed5a.pck"
+   "sha": "dafc9ee7d52a5b1b03d0d4bcfc7a20a03205ebd0c1e2561ee72c82842b7c46a5",
+   "size": 6956868,
+   "at": "files/sounds.dafc9ee7d5.pck"
   },
   "parts/things-0.pck": {
-   "sha": "bcb114f86bf8675db5a21c0b7549e6d4d457e86cbea96fa86a52eb7ea8d30828",
-   "size": 29322208,
-   "at": "files/things-0.bcb114f86b.pck"
+   "sha": "84fd2739f72874a547c7f1057544279367eeaa949b8230255d7618c6f0a1822d",
+   "size": 29302944,
+   "at": "files/things-0.84fd2739f7.pck"
   },
   "parts/things-1.pck": {
-   "sha": "5078ffd5f7a8a816b6a8c5d12448c8db42f9714c35d9663e10ff723f52c95731",
-   "size": 51906120,
-   "at": "files/things-1.5078ffd5f7.pck"
+   "sha": "69041c1377b2193288d73fb0d528381c2dcf39cfbc7c1c9a112afef44de4ec6a",
+   "size": 51897320,
+   "at": "files/things-1.69041c1377.pck"
   },
   "parts/things-2.pck": {
-   "sha": "60dc746e3b5292955f3206369e6937793c0ceaea4e5f065d82e1612dca85ce41",
-   "size": 27636992,
-   "at": "files/things-2.60dc746e3b.pck"
+   "sha": "ddc6d6ee3e58e20f91f42745305ed461a10a9d2649036e23092a7eaedbae69fb",
+   "size": 27636224,
+   "at": "files/things-2.ddc6d6ee3e.pck"
   },
   "parts/things-3.pck": {
-   "sha": "a5a8da45bb4c260db1b3d9d232994e4b08d904f3a053f4581e580ca41a8eb261",
-   "size": 52431676,
-   "at": "files/things-3.a5a8da45bb.pck"
+   "sha": "1d3d01595b248f4cc43d2f161d9ec504d2e444bca74eee570da94f7eb0d103f5",
+   "size": 52460060,
+   "at": "files/things-3.1d3d01595b.pck"
   },
   "parts/voices-0.pck": {
    "sha": "bb6a4833c079251b861a0510a2cedb7acbb53766849fdc23058cd73a6ac203d1",

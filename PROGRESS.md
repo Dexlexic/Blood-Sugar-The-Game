@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | Plan OKed 30 December. **Level 2 done in 24.0**. Next: 3 to 5, after corrections to 2 |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | Plan OKed 30 December. **Level 2 done in 24.0, rebuilt as one building in 24.1**. Next: 3 to 5, a floor plan first |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,41 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.1, 30 December 2026
+
+### Level 2 rebuilt as one building
+
+The verdict on 24.0 was: too angular, high areas that made no sense, not an actual place. The level is now built from a [floor plan](evidence/24.1-level-2-floor-plan.png): rooms share thin walls, corners are square, ceilings are as high as the work in the room needs. The only thing upstairs is the dispatch office, which has to see the lift, the racks and the lorries. Pictures: [the rooms](evidence/24.1-level-2-rooms.jpg), [the map in the game](evidence/24.1-level-2-map.png).
+
+| Rule | Result | Measured |
+|---|---|---|
+| 3. Everything new is met safely first | PASS | Guard: one alone in reception, back turned. Patient: asleep in the cold store. Riot guard: one alone in Security, then three after the alarm. Drone: seen killing somebody down the racks. Four seconds of standing still costs 18, 0, 33 and 39 of 100 health |
+| 4. Something every 20 seconds | PASS | Walked from start to exit at walking speed: longest gap 11.3 s, with the offices and lockers 11.8 s |
+| 6. One working machine | PASS | The switchboard feeds the goods lift. What you switch off changes the building: reception goes dark, the cold store opens a second way into Receiving, or the fan in the air duct stops |
+| 7. Quiet stretches | PASS | The music steps back in the plant room, the break room and the kitchen |
+| 8. Changed when you come back | PASS | Reception is red, with five more guards, once you have the yellow card |
+| 15. Safe room and warning | PASS | Break room: 12 of 12 checks (saves, you get up there, the dead stay dead, no enemy gets in) |
+| A gap only a slide fits | PASS | The shutter of the tool crib. Inside is a switch that lifts it, so nobody is shut in |
+| Nobody gets stuck | PASS | Tried on all 776 squares |
+| Enemies find the doors | PASS | Six chases from room to room, 5 to 15 s each |
+| The boss can be beaten | PASS | The Chief in 25 s by a player who knows his trick |
+| Two and three players, and a computer teammate | PASS | Switchboard, lift, events, boss and exit agree on both machines, 20 of 20. The teammate rides the lift and takes the stairs |
+
+Taken out: the ledge that only a dash reached. It was one of the high places without a reason.
+
+### Boss weak spots
+
+After 45 seconds of fighting a boss without finding the trick, a box says what his weak spot is. [Picture](evidence/24.1-weak-spot-popup.jpg).
+
+| Test | Result | Measured |
+|---|---|---|
+| Every boss has one | PASS | 21 of 21, at 45.0 s, on screen for 9 s |
+| The fight goes on | PASS | The game does not pause and the camera is not touched |
+| It stays away if you found the trick yourself | PASS | |
+| Two players | PASS | Both see it |
+
+Not tested: a real Windows PC, a real controller, a real Steam Deck, playing over the internet, and how it sounds.
 
 ## 24.0, 30 December 2026
 

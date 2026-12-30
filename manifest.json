@@ -1,10 +1,10 @@
 {
- "version": "24.0",
+ "version": "24.1",
  "news": [
-  "Level 2 is brand new: one tall hall, everything around it",
-  "Power the vehicle lift from the switchboard to get upstairs",
-  "A safe room before the boss: it saves your game",
-  "Something happens every 20 seconds, wherever you walk",
+  "Level 2 rebuilt from a floor plan: one real building",
+  "Reception, canteen, offices, cold store, loading dock, lorries",
+  "Upstairs is now the dispatch office, and there for a reason",
+  "Bosses: after 45 seconds the screen tells you the weak spot",
   "Levels 3 to 19 are still the old ones. They are next"
  ],
  "files": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "1df821b591521d609a94fbcec071c3ccff3ce20fd489ecbb655158321f38d7b8",
-   "size": 5693948,
-   "at": "files/blood-sugar.1df821b591.pck"
+   "sha": "ceff7caa59af9a157434e56db84ec120946e95c50e44abb9463143c02603742d",
+   "size": 5706260,
+   "at": "files/blood-sugar.ceff7caa59.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",

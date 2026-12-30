@@ -1,10 +1,11 @@
 {
- "version": "23.6",
+ "version": "24.0",
  "news": [
-  "Dash: left Alt, or the left stick again while sprinting",
-  "It works once in the air too, and gets you further than a jump",
-  "Slides fit under things too low to crouch under. Try the dunes",
-  "Enemies aim lower at somebody who is low"
+  "Level 2 is brand new: one tall hall, everything around it",
+  "Power the vehicle lift from the switchboard to get upstairs",
+  "A safe room before the boss: it saves your game",
+  "Something happens every 20 seconds, wherever you walk",
+  "Levels 3 to 19 are still the old ones. They are next"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -13,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "bf2e11b03f30f38b20f11335b50bd44b9cfff37b405f930421ef3d9baec078c1",
-   "size": 5629116,
-   "at": "files/blood-sugar.bf2e11b03f.pck"
+   "sha": "1df821b591521d609a94fbcec071c3ccff3ce20fd489ecbb655158321f38d7b8",
+   "size": 5693948,
+   "at": "files/blood-sugar.1df821b591.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",

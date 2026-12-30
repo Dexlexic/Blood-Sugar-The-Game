@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | Next: plan first. Moved to the front on 30 December |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | Plan OKed 30 December. **Level 2 done in 24.0**. Next: 3 to 5, after corrections to 2 |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,30 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.0, 30 December 2026
+
+### New level 2: Receiving
+
+One tall hall with every department round it. Map: [level 2](evidence/24.0-level-2-map.png). Pictures: [the rooms](evidence/24.0-level-2-rooms.jpg), [the hall lit, dark, through the glass, and after the alarm](evidence/24.0-hall-light-dark-alarm.jpg).
+
+| Rule | Result | Measured |
+|---|---|---|
+| 3. Everything new is met safely first | PASS | Guard: one alone at the front door. Patient: asleep in the cold store. Riot guard: one alone in Security, then three after the alarm. Drone: seen killing somebody across the room, wakes four seconds later. Standing still in front of each for four seconds costs 22, 24, 0 and 15 of 100 health |
+| 4. Something every 20 seconds | PASS | Walked from start to exit at walking speed: longest gap 12.1 s. By the back corridor 19.8 s |
+| 6. One working machine | PASS | The switchboard: mains 100, the lift wants 60. Everything you need is written on it. Too much and it trips. It feeds the lift that takes you to the gallery, and what you switch off changes the rooms: the hall goes dark, the cold store opens, the fan in the duct stops |
+| 7. Two quiet stretches | PASS | Plant room and break room, and the service corridor if you go that way: the music drops to 12 % |
+| 8. A place that has changed when you come back | PASS | The hall is red, with an alarm and five more guards, once you have the yellow card. The ride and the disaster of this chapter come in levels 3 and 5, as planned |
+| 15. Safe room and warning | PASS | Break room: saves by itself and at the machine. After dying you get up there with your cards, guns and ammunition, the dead stay dead, what you took stays taken. No enemy gets in. A board over the next door says there is no way back. Upgrades and fast travel come with features 12 and 2 |
+| Locked door seen before its key | PASS | Security (blue), Receiving (yellow) and the break room (red) all open off the hall |
+| A gap only a slide fits | PASS | Shutter 0.92 m up in Receiving: walking and crouching are stopped, a slide goes in and out again |
+| A gap only a dash crosses | PASS | Ledge to ledge in Receiving: a running jump falls short, with a dash you are across |
+| Nobody gets stuck | PASS | Tried on all 1057 squares |
+| Enemies arrive out of sight | PASS | 36 of 36 arrive, none in view |
+| The boss can be beaten | PASS | The Chief in 32 s by a player who knows his trick |
+| Two players, and a computer teammate | PASS | Switchboard, lift, events, boss and exit agree on both machines, 20 of 20. The computer teammate rides the lift with you |
+
+Not tested: a real Windows PC, a real controller, a real Steam Deck, playing over the internet, and how it sounds.
 
 ## 23.6, 30 December 2026
 

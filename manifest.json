@@ -1,11 +1,10 @@
 {
- "version": "23.5",
+ "version": "23.6",
  "news": [
-  "Guns have magazines: R reloads, or X on a controller",
-  "Right mouse or LT aims. Q and E lean, or LB and RB while aiming",
-  "Moved: use is F, juice is H, second fire is the wheel click or Y",
-  "Enemies arrive out of sight. New door sounds",
-  "Blood and bullet holes no longer hang in the air past an edge"
+  "Dash: left Alt, or the left stick again while sprinting",
+  "It works once in the air too, and gets you further than a jump",
+  "Slides fit under things too low to crouch under. Try the dunes",
+  "Enemies aim lower at somebody who is low"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +13,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "574ee283e32c851a2f406055c6f1ba6e8f71caa5cb9a9f6de31755045f68b4c2",
-   "size": 5624444,
-   "at": "files/blood-sugar.574ee283e3.pck"
+   "sha": "bf2e11b03f30f38b20f11335b50bd44b9cfff37b405f930421ef3d9baec078c1",
+   "size": 5629116,
+   "at": "files/blood-sugar.bf2e11b03f.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -134,9 +133,9 @@
    "at": "files/pictures.8ce6b26c74.pck"
   },
   "parts/sounds.pck": {
-   "sha": "dafc9ee7d52a5b1b03d0d4bcfc7a20a03205ebd0c1e2561ee72c82842b7c46a5",
-   "size": 6956868,
-   "at": "files/sounds.dafc9ee7d5.pck"
+   "sha": "13bcc34a9e8449d7e2b9d6d63d3bd0fb0722330ec7b33e4cbf5a7694484f71f0",
+   "size": 6972356,
+   "at": "files/sounds.13bcc34a9e.pck"
   },
   "parts/things-0.pck": {
    "sha": "84fd2739f72874a547c7f1057544279367eeaa949b8230255d7618c6f0a1822d",

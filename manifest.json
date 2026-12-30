@@ -1,10 +1,11 @@
 {
- "version": "23.3",
+ "version": "23.4",
  "news": [
-  "NEW: a proper main menu. New Game, Options, Load Game, Help, Quit",
-  "Loading screens with a progress bar, and a poster for every level",
-  "Trucks and carts really fly off the jumps in the Dunes",
-  "Golf cart: everybody sits. Back doors and windows from inside the truck"
+  "The two storey houses have a real upstairs now: go up and look around",
+  "Computer players crouch, duck in a fight and slide with you",
+  "See-through corners closed on houses, trucks and in the levels",
+  "Dome building by the Oasis: whole roof back. Hay bale sky fixed",
+  "SWAT gunfire sounds like guns now, not bongos"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -13,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "ec80280bc3bdc1cb70f1fc145c191b3e37d8cdb6990e5769bd348b584aa82fd8",
-   "size": 5571888,
-   "at": "files/blood-sugar.ec80280bc3.pck"
+   "sha": "d97db70dc6a52fba4f66b85660cc47464c588c1e64e3a33862e061bef07cd799",
+   "size": 5587056,
+   "at": "files/blood-sugar.d97db70dc6.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -133,9 +134,9 @@
    "at": "files/pictures.8ce6b26c74.pck"
   },
   "parts/sounds.pck": {
-   "sha": "849da219d617918f3d455b28873761b3bd7278ed4ae49c07a30a77547419053c",
-   "size": 6716584,
-   "at": "files/sounds.849da219d6.pck"
+   "sha": "251d1eed5a8987d36fa8a18fb6c7a2292617919738f47d0f076a58a9c6edbbeb",
+   "size": 6676812,
+   "at": "files/sounds.251d1eed5a.pck"
   },
   "parts/things-0.pck": {
    "sha": "bcb114f86bf8675db5a21c0b7549e6d4d457e86cbea96fa86a52eb7ea8d30828",

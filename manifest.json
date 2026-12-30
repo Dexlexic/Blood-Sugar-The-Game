@@ -1,10 +1,11 @@
 {
- "version": "22.1",
+ "version": "23",
  "news": [
-  "Fixed: the game closed when you talked to Justin behind the hay bales",
-  "The front door of 5135 57th is clear, no more board across it",
-  "Two drivers and the mail carrier have their proper clothes and faces",
-  "Next: better people, 3D weapons and props, driving from the seat"
+  "Every person, beast and boss made again, and new deaths for all of them",
+  "3D weapons in your hands, 3D props, and C4 (key X)",
+  "Drive from the seat with V: real insides for both trucks and the Camaro",
+  "Puzzles that fit their century, and a real city in The Sugar Racket",
+  "Split level homes with hidden weapons, and a jump park in the Dunes"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -13,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "b816c0fe1fdde6031a3e3364b6fb9d4dc3efcd5349e8d15ed48245191248bce9",
-   "size": 3785704,
-   "at": "files/blood-sugar.b816c0fe1f.pck"
+   "sha": "bb46ad12ca2a73ecf8e609d068ef67187a62a31fad0d0b285eb22dbee224c0cd",
+   "size": 4379308,
+   "at": "files/blood-sugar.bb46ad12ca.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -43,119 +44,139 @@
    "at": "files/music.886dafc79c.pck"
   },
   "parts/people-00.pck": {
-   "sha": "6afc5d3d3b1972438152bb0932b85dd2aca587aad62b289bdd0666cef5bf93a7",
-   "size": 38398884,
-   "at": "files/people-00.6afc5d3d3b.pck"
+   "sha": "980e60a1bab25f4cd8177172a7e98308f22dc6a21c43361b0ba8121ab008652b",
+   "size": 31550752,
+   "at": "files/people-00.980e60a1ba.pck"
   },
   "parts/people-01.pck": {
-   "sha": "21f89f0bbdea0350d558c4b417bc3c48bd539dde613931ca4bc02341b55e5522",
-   "size": 51545128,
-   "at": "files/people-01.21f89f0bbd.pck"
+   "sha": "34d93b22783eaa4403ac9ea6042aad4bdbcde94d8f94729152695ca84fd6e263",
+   "size": 35272744,
+   "at": "files/people-01.34d93b2278.pck"
   },
   "parts/people-02.pck": {
-   "sha": "4602ed94c44f1e1bd43a83e55edc12f0260041af9a3abd7cf45e8fd69720c0b0",
-   "size": 34182696,
-   "at": "files/people-02.4602ed94c4.pck"
+   "sha": "634e28c217aca21a650f19fb6d928ecb9821be60b1151dbb691212dc3a7e209b",
+   "size": 38863752,
+   "at": "files/people-02.634e28c217.pck"
   },
   "parts/people-03.pck": {
-   "sha": "69731215a889534f6fd06fe0936c85da6646ec39e8f2f800e32c54a92547a21c",
-   "size": 51939832,
-   "at": "files/people-03.69731215a8.pck"
+   "sha": "cc4cc765b0139d7f71243afef11a72bee08c6d87067e6bbc00719a8fee003255",
+   "size": 43927576,
+   "at": "files/people-03.cc4cc765b0.pck"
   },
   "parts/people-04.pck": {
-   "sha": "6496d4963da19e5598722c85036cdbf47d8e25cccfd6ec586671516be28b716d",
-   "size": 25646084,
-   "at": "files/people-04.6496d4963d.pck"
+   "sha": "40f289417c5d2d97c4eae96e84cbdc093dd088bfa2e995c650992b87f633c016",
+   "size": 35049668,
+   "at": "files/people-04.40f289417c.pck"
   },
   "parts/people-05.pck": {
-   "sha": "a259958e05797e54d24c395cd9fbd2a1f424258509f5f0a4361ed92bb68296cd",
-   "size": 31429384,
-   "at": "files/people-05.a259958e05.pck"
+   "sha": "b516ab5e6a204fb6cab3210618c8ca0d0311e1a4a4effd7563e865cc666e1f60",
+   "size": 35928232,
+   "at": "files/people-05.b516ab5e6a.pck"
   },
   "parts/people-06.pck": {
-   "sha": "90344ac339304ccffb34f1e79a1c9829f890af14171da7721e744f78a0dc3a1a",
-   "size": 38275324,
-   "at": "files/people-06.90344ac339.pck"
+   "sha": "625da785902f8a12057df0ab6b091263780e91319eec03fd78552b848aea216f",
+   "size": 44456348,
+   "at": "files/people-06.625da78590.pck"
   },
   "parts/people-07.pck": {
-   "sha": "82d77f1e166a89d8ad43ecac4664da885a6349be1824a2100b33ddaf86e84623",
-   "size": 34276584,
-   "at": "files/people-07.82d77f1e16.pck"
+   "sha": "7db41c7ed5cb377b34c300179918b86bbb8abee30a5182622d0045fb968ed125",
+   "size": 35952680,
+   "at": "files/people-07.7db41c7ed5.pck"
   },
   "parts/people-08.pck": {
-   "sha": "0c021ccf142c29ad162151132e2b662ef980ac42e8fe0335e73089f6d94e420f",
-   "size": 49708632,
-   "at": "files/people-08.0c021ccf14.pck"
+   "sha": "25cb9346f13fabbf0c43ed5d55bfe3e11277be7be30d65f7ff917dc07dec1ff3",
+   "size": 62237304,
+   "at": "files/people-08.25cb9346f1.pck"
   },
   "parts/people-09.pck": {
-   "sha": "cec523bbf83236c67673d681dada5ebf8857df854d2e859c75c185ce967ef482",
-   "size": 28445640,
-   "at": "files/people-09.cec523bbf8.pck"
+   "sha": "1693ba2bbefa4828092c1cfa5d5f7d25f1d1d5b0b3e9140c6272f208c30d79ca",
+   "size": 32549288,
+   "at": "files/people-09.1693ba2bbe.pck"
   },
   "parts/people-10.pck": {
-   "sha": "41ced76efc837dabada0e2977af2ba3b30334f900fd9bd41f77ee3cf68fe5cc3",
-   "size": 28155496,
-   "at": "files/people-10.41ced76efc.pck"
+   "sha": "eb865b5bc63eace040a8c2f093ec80383317d577f06e612dce04cd0c5936dc93",
+   "size": 40510376,
+   "at": "files/people-10.eb865b5bc6.pck"
   },
   "parts/people-11.pck": {
-   "sha": "187dc63b5a626ebd06bd371b5492b394cae3ecfcd015431c9a2437cb1ecb43cb",
-   "size": 25745616,
-   "at": "files/people-11.187dc63b5a.pck"
+   "sha": "ebbe867ba268cbb617c5ecadbf3b11d4e1172f4eacf91b59231d9759a776532c",
+   "size": 24347920,
+   "at": "files/people-11.ebbe867ba2.pck"
   },
   "parts/people-12.pck": {
-   "sha": "6cb7bfee33acad3b03acaa7396df5e8d86fa1633f6974675e7ddbd92bc713c12",
-   "size": 35166048,
-   "at": "files/people-12.6cb7bfee33.pck"
+   "sha": "1afe2623c1d7b22816a6df0bcfe2ed3de22c46b044ca1315c265d514d9af9618",
+   "size": 49403520,
+   "at": "files/people-12.1afe2623c1.pck"
   },
   "parts/people-13.pck": {
-   "sha": "81c0c2adfe79b746e5fc733498812feb0729f4d049eb133624ed4c813e8f65c9",
-   "size": 34393816,
-   "at": "files/people-13.81c0c2adfe.pck"
+   "sha": "635685df7cc255f090ff30a57fdcdb22022cf52ee11ad5ebb69ada45a4631ec3",
+   "size": 48499288,
+   "at": "files/people-13.635685df7c.pck"
   },
   "parts/people-14.pck": {
-   "sha": "30de3145dc7a62a0f52142ea6ba09cbb658f1b7b6d91504676c151ea05b91b04",
-   "size": 30706736,
-   "at": "files/people-14.30de3145dc.pck"
+   "sha": "09f175b67ec97f0b609fc6e8e815e65779b54313edbd45d60e7d06f2d3fb59e7",
+   "size": 25636592,
+   "at": "files/people-14.09f175b67e.pck"
   },
   "parts/people-15.pck": {
-   "sha": "9d45461664dae29decd3da60c5e13d0962be0400ea1b9f10987c2cb21b2cf6df",
-   "size": 9892724,
-   "at": "files/people-15.9d45461664.pck"
+   "sha": "3baa3d47121a2f61a6f381093fea59fd712d6152d5ff79fc512b08c7f4b8ea64",
+   "size": 18234836,
+   "at": "files/people-15.3baa3d4712.pck"
   },
   "parts/people-16.pck": {
-   "sha": "198e22fd6078602b20c333853b9023a8da653ebc430702b57dc3a4ea87d838e4",
-   "size": 32381856,
-   "at": "files/people-16.198e22fd60.pck"
+   "sha": "34bad403d068fd4162a0b3501db6728874c8866a11e0c7348e993e913106cbc8",
+   "size": 41442720,
+   "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "7e4651bd99eb8ce0645888e5a50ce72e58bb553100b143278999a44a72ae1773",
-   "size": 24737808,
-   "at": "files/pictures.7e4651bd99.pck"
+   "sha": "fb0490f0fffc9b4a7e4b63b78b1c1b77d2d672769e099426b9332f0715bb8de4",
+   "size": 33583144,
+   "at": "files/pictures.fb0490f0ff.pck"
   },
   "parts/sounds.pck": {
-   "sha": "00a1a1a8f78f775510d9b7fe1711f6a22640aa21508a9eab1ee2f7a941470856",
-   "size": 6571964,
-   "at": "files/sounds.00a1a1a8f7.pck"
+   "sha": "f6163084f4584cd60c14b5d254884fb416276038312d2bfa0944f85559bfcbf5",
+   "size": 6629896,
+   "at": "files/sounds.f6163084f4.pck"
+  },
+  "parts/things-0.pck": {
+   "sha": "bcb114f86bf8675db5a21c0b7549e6d4d457e86cbea96fa86a52eb7ea8d30828",
+   "size": 29322208,
+   "at": "files/things-0.bcb114f86b.pck"
+  },
+  "parts/things-1.pck": {
+   "sha": "5e8cc42e0deaa7c86acb023e0fd9b6eaa22e59e5ea160e15b4d4af0ea72c0820",
+   "size": 51571272,
+   "at": "files/things-1.5e8cc42e0d.pck"
+  },
+  "parts/things-2.pck": {
+   "sha": "60dc746e3b5292955f3206369e6937793c0ceaea4e5f065d82e1612dca85ce41",
+   "size": 27636992,
+   "at": "files/things-2.60dc746e3b.pck"
+  },
+  "parts/things-3.pck": {
+   "sha": "81ceb665c84bcaa3156babdc7bf33133b5521d530a3d1ce555b7da6105280447",
+   "size": 52360380,
+   "at": "files/things-3.81ceb665c8.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "0a7e2451200e37b837d3f8e6b6b1494487a58e60a0e0d05d935c871a7f70086d",
-   "size": 5340144,
-   "at": "files/voices-0.0a7e245120.pck"
+   "sha": "bb6a4833c079251b861a0510a2cedb7acbb53766849fdc23058cd73a6ac203d1",
+   "size": 5554984,
+   "at": "files/voices-0.bb6a4833c0.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "383df484ba2b7601df27b55391053982089b251443de0230467e6fde93e93bbc",
-   "size": 6462348,
-   "at": "files/voices-1.383df484ba.pck"
+   "sha": "b6c6d3384ee184ff2175fb4b58924da08806042b5fd2a90481d563747c4cc505",
+   "size": 6822928,
+   "at": "files/voices-1.b6c6d3384e.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "4922826dc82a97ae25a4f4c47365fa46e930e51c41e1758191540e568a49a1be",
-   "size": 6048984,
-   "at": "files/voices-2.4922826dc8.pck"
+   "sha": "f0d1e8ce85ff4b82447554029ce54b0ed646b711f3039d512bdaf597a4e651ef",
+   "size": 6339668,
+   "at": "files/voices-2.f0d1e8ce85.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "0a15a2c7f7e7d0b7fa766442867250ff50506cc16c5a16d10deca2c8c747b7c0",
-   "size": 5994820,
-   "at": "files/voices-3.0a15a2c7f7.pck"
+   "sha": "ccf6f6625ce8e9de86640dcddd4e7cc9aefeeca4bcc0ceb206f4e5d10ffecec7",
+   "size": 6199724,
+   "at": "files/voices-3.ccf6f6625c.pck"
   }
  }
 }

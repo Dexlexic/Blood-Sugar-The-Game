@@ -6,8 +6,8 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5. Levels 13 to 15 done in 24.6**. Next: 16 to 19 |
-| 4 | 11. A second fire on every weapon | Waiting |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5. Levels 13 to 15 done in 24.6. Levels 16 to 19 done in 24.7, so all of 2 to 19 are done** |
+| 4 | 11. A second fire on every weapon | **Next.** The [plan](https://claude.ai/artifact/Hr7qEq8F6RECkHijs1DUPu) waits for an OK |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
 | 7 | 5. Every enemy has its own way of behaving | Waiting |
@@ -15,6 +15,42 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.7, 30 December 2026
+
+### Levels 16 to 19 rebuilt: a grand hotel, an embassy, a mall, a moon base
+
+| Level | The place | What happened there | Pictures |
+|---|---|---|---|
+| 16 | State Street and the grand hotel: lobby, bedrooms, roof, and under them a still and a bar behind a wall of bottles | The bookkeeper hid the four ledgers and left a phone number. Everybody who drinks here now works here | [plan](evidence/24.7-level-16-floors.png), [pictures](evidence/24.7-level-16-rooms.jpg) |
+| 17 | A parade square with an embassy, a tractor works and a wall. Under it a war room and a missile silo | Everybody has a button, and Pruitt sold them all the same one. One minute to midnight since Tuesday | [plan](evidence/24.7-level-17-floors.png), [pictures](evidence/24.7-level-17-rooms.jpg) |
+| 18 | A dark shopping mall on two floors, with delivery tunnels below | Free cola on opening day. The customers never left. The night guard pulled the plug himself | [plan](evidence/24.7-level-18-floors.png), [pictures](evidence/24.7-level-18-rooms.jpg) |
+| 19 | A base in the wall of a moon crater, with the time engine under it and a glass dome on top | A crew of six grew sugar until the sugar wanted more room | [plan](evidence/24.7-level-19-floors.png), [pictures](evidence/24.7-level-19-rooms.jpg) |
+
+| Rule | Level 16 | Level 17 | Level 18 | Level 19 |
+|---|---|---|---|---|
+| 3. Everything new is met safely first. In brackets: health lost of 100 by standing still for four seconds | PASS. Gangsters: in the street (0) | PASS. Red guards: in the square (0) | PASS. Punks: in the hall (0) | PASS. Moon troops: in the crater (0) |
+| Nobody attacks while you stand where you arrive | PASS, 48 s | PASS, 48 s | PASS, 50 s | PASS, 48 s |
+| 4. Something every 20 seconds, walked from start to exit | PASS, longest gap 18.6 s | PASS, 18.6 s | PASS, 15.4 s | PASS, 8.2 s |
+| 6. One working machine that changes the place | PASS. Four notes on the piano open the wall of bottles | PASS. Four radios in the right order open the bookcase | PASS. Three breakers switch the whole mall on over your head | PASS. A laser, turned with mirrors, opens the hatch to the engine |
+| 7. Quiet stretches | PASS. Bedrooms, passage under the street, cloakroom | PASS. Side street, typists, last telephone | PASS. Delivery tunnel, cinema, lost and found | PASS. Crater, crew quarters, last airlock |
+| 8. A ride | PASS. Liquor hoist, cellar to roof, 6.2 s | PASS. Lift past the missile, 3.6 s | PASS. Glass lift, 3.5 s | PASS. Gravity shaft, 4.9 s |
+| 8. Changed when you come back | PASS. State Street, with the Bureau's cars | PASS. The square: tanks gone, sirens on | PASS. The hall, lit | PASS. The engine, stopped and floating |
+| 15. Safe room and warning | PASS | PASS | PASS | PASS |
+| Nobody gets stuck, every square tried | PASS, 1882 | PASS, 1554 | PASS, 2099 | PASS, 1652 |
+| Doors, tried from both sides | PASS | PASS | PASS | PASS |
+| Boss falls to his trick | PASS, 21 s | PASS, 34 s | PASS, 49 s | PASS, 13 s |
+| Saving, loading, enemies finding you, a computer teammate, two players (machines and rides included) | PASS | PASS | PASS | PASS |
+
+### New voices and sound effects
+
+438 lines of Katlyn, Justin and Zak and 378 sound effects are new, made with ElevenLabs. Checked: every file is where the game looks for it, starts on time and is about as loud as the one it replaces. The old ones are kept, so any single one can come back.
+
+Checked again: levels 2 to 15 from start to exit with their doors, bosses and teammates.
+
+Known: the hardest meetings are the mirror lab in level 19 (27 to 63 health lost in four seconds of standing still) and the speakeasy in level 16 (62). In level 6 there is one open spot, down by the water, where an enemy that arrives can have nowhere to hide: 4 to 6 of 36 came into view there, all others in levels 2 to 19 came from out of sight.
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the sounds by ear.
 
 ## 24.6, 30 December 2026
 

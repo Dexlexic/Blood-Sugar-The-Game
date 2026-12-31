@@ -1,11 +1,11 @@
 {
- "version": "24.6",
+ "version": "24.7",
  "news": [
-  "Levels 13 to 15 rebuilt: Silver Creek, the Big Smoke, Hill 417",
-  "No more cutscenes: everything happens around you, you keep control",
-  "Lifts crush what is under them. That includes you",
-  "Fixed: missing gun in level 7, barge and walls in Egypt, stairs in Rome",
-  "Levels 16 to 19 still have the old layouts. They are next"
+  "Levels 16 to 19 rebuilt: grand hotel, embassy and silo, mall, moon base",
+  "New voices for Katlyn, Justin and Zak",
+  "Almost every sound effect is new: guns, doors, monsters, machines",
+  "Every level from 2 to 19 is now a real place with several floors",
+  "This update is bigger than usual because of the new sounds"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "51f3c0948227c59f7f61022e575a4264ac0458312cacb21e5055572159463692",
-   "size": 6387944,
-   "at": "files/blood-sugar.51f3c09482.pck"
+   "sha": "f469fb308efb22870f88fdc7679fc08c6754dcb8a7ae69f4fa9662e936f19e88",
+   "size": 6705856,
+   "at": "files/blood-sugar.f469fb308e.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -129,14 +129,14 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "04faf36157d820c1a1992be77ff5b419867aee9a4877e1d9ff0857333216acc1",
-   "size": 83326988,
-   "at": "files/pictures.04faf36157.pck"
+   "sha": "b5420f98001f1911e7f4d8f5e50b7f85e4cccb7c30ea44ca90e1efe3508e887b",
+   "size": 83593612,
+   "at": "files/pictures.b5420f9800.pck"
   },
   "parts/sounds.pck": {
-   "sha": "33b1c7b2bce8b8721e1ab6ab4f9c6431475997803b28fc148d3c14b6816bcd42",
-   "size": 7302276,
-   "at": "files/sounds.33b1c7b2bc.pck"
+   "sha": "2e75eb07f135544be7c6ea51512ea62f4e6daa7bd3aad01528ac14374e149470",
+   "size": 9100004,
+   "at": "files/sounds.2e75eb07f1.pck"
   },
   "parts/things-0.pck": {
    "sha": "84fd2739f72874a547c7f1057544279367eeaa949b8230255d7618c6f0a1822d",
@@ -159,24 +159,24 @@
    "at": "files/things-3.1d3d01595b.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "ddb964ae61edef8284c3b48f1cf89a3ffee1913f6dd935257897053381020894",
-   "size": 6036328,
-   "at": "files/voices-0.ddb964ae61.pck"
+   "sha": "6a12bd27c5096eec915ae35fe4d1d8ad1974308bba61d952781b640256f9167f",
+   "size": 7159688,
+   "at": "files/voices-0.6a12bd27c5.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "6ac0f0ebedb67ac2d5f384fae27011b6395b6147b3db472213ae9be90016a393",
-   "size": 7302704,
-   "at": "files/voices-1.6ac0f0ebed.pck"
+   "sha": "c81a2578c1ee6ae861e315a20cae5d3a6e379e1693cd4f5eb8c9530494df56e3",
+   "size": 8633424,
+   "at": "files/voices-1.c81a2578c1.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "dffbdda3fdc25ab1646ba7a3d819c7bcdfb88ddccbb058dfd175b611d4746d91",
-   "size": 6808244,
-   "at": "files/voices-2.dffbdda3fd.pck"
+   "sha": "0510b7d86439876d61ed65ad9d253c44e8abf9fb2513953cc26aa8dd27d16c3e",
+   "size": 7930804,
+   "at": "files/voices-2.0510b7d864.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "3dd1a46090ea8b58809e68a394d2fda97fcd81a4b008e3bd4848ea56ee9606e0",
-   "size": 6659660,
-   "at": "files/voices-3.3dd1a46090.pck"
+   "sha": "6e5ad676eab4853045843363f51ea6926901bdfb0363869f49f5a3ec4c7656de",
+   "size": 7825740,
+   "at": "files/voices-3.6e5ad676ea.pck"
   }
  }
 }

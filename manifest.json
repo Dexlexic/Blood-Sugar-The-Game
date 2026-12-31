@@ -1,11 +1,11 @@
 {
- "version": "24.5",
+ "version": "24.6",
  "news": [
-  "Levels 10 to 12 rebuilt: the northmen's fjord, the castle, the pirate reef",
-  "Ride a longship off a crane and a galleon up to the fort",
-  "Drop the drawbridge, load the trebuchet, open the tide gate",
-  "Fixed: the stone lift in level 8 moved sideways and you could miss it",
-  "Levels 13 to 19 still have the old layouts. 13 to 15 are next"
+  "Levels 13 to 15 rebuilt: Silver Creek, the Big Smoke, Hill 417",
+  "No more cutscenes: everything happens around you, you keep control",
+  "Lifts crush what is under them. That includes you",
+  "Fixed: missing gun in level 7, barge and walls in Egypt, stairs in Rome",
+  "Levels 16 to 19 still have the old layouts. They are next"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "0d8fe9bf5dba3a86d7184ee7ac667a80f4af624d2b808ebed22d6bb75db7f957",
-   "size": 6147148,
-   "at": "files/blood-sugar.0d8fe9bf5d.pck"
+   "sha": "51f3c0948227c59f7f61022e575a4264ac0458312cacb21e5055572159463692",
+   "size": 6387944,
+   "at": "files/blood-sugar.51f3c09482.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -129,9 +129,9 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "ce9be39a30c4a0f6c49309454c77de378e4891fd3bde0e2ca1813cc4cf0d391e",
-   "size": 83157884,
-   "at": "files/pictures.ce9be39a30.pck"
+   "sha": "04faf36157d820c1a1992be77ff5b419867aee9a4877e1d9ff0857333216acc1",
+   "size": 83326988,
+   "at": "files/pictures.04faf36157.pck"
   },
   "parts/sounds.pck": {
    "sha": "33b1c7b2bce8b8721e1ab6ab4f9c6431475997803b28fc148d3c14b6816bcd42",

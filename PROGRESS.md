@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5**. Next: 13 to 15 |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5. Levels 13 to 15 done in 24.6**. Next: 16 to 19 |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,66 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.6, 30 December 2026
+
+### No more cutscenes
+
+Every scene now happens around you. You keep your own eyes, your legs and your hands the whole time. Pictures: [living room, hay bales, seed plant, police, two time rings](evidence/24.6-live-scenes.jpg).
+
+| Scene | You can walk and look, own eyes | It goes on |
+|---|---|---|
+| Living room | PASS | PASS, ends by itself after 23 s, then the phone rings |
+| Hay bales | PASS | PASS, night comes after 74 s |
+| Seed plant | PASS | PASS, a shot cuts Pruitt short and the fight starts |
+| Police | PASS | PASS, they come at you right after |
+| Pruitt at the time ring, levels 5 to 19 | PASS | PASS, you walk into the ring yourself |
+| Three players in the living room and the seed plant | PASS | PASS, everybody sees the same line at the same time, nobody is moved or held |
+
+### Found by playing
+
+| What | Result |
+|---|---|
+| Level 7: the gun for the teleporter was missing | PASS. It lies in the middle in front of the gate, and if you walk into the ring without it, one is put in front of you |
+| Level 8: the barge could not be walked and bullets hit nothing | PASS. The deck was walked in 16 directions. Both ends are closed with boards now. Bullets hit what you see, in all period levels |
+| Seeing through buildings | PASS. 43 suspicious spots in levels 2 to 15 looked at in pictures |
+| Writing across doorways | PASS. All writings and marks in levels 3 to 15 measured, 18 moved. One in level 6 lies 10 cm off a crooked rock wall |
+| Muzzle flash out of nowhere | PASS. It was your own reflection's. Only the mirror sees it now |
+| Boss bar and weak spot hint too early | PASS. Not shown in any of the other rooms, there as soon as you meet him |
+| Lifts crush what is under them | PASS. Enemy dies, you die, riding it or standing beside it is safe |
+| A wall in front of the portal in level 8 | PASS. The way to every portal is walked in the test of every level |
+| Industrial stairs in Rome | PASS. They were the lab's. Levels 9 to 15 have stairs of their own time. Card readers beside locked doors became iron locks with a keyhole, painted warning stripes are gone |
+
+### Levels 13 to 15 rebuilt: a mining town, a factory district, a hill at war
+
+| Level | The place | What happened there | Pictures |
+|---|---|---|---|
+| 13 | One bent street, rooms and a footbridge above it, a silver mine and a big hole below | The mine ran out. The company paid in cans, and hired the gang as its bank | [plan](evidence/24.6-level-13-floors.png), [pictures](evidence/24.6-level-13-rooms.jpg) |
+| 14 | A market square with sewers under it, workshops over it and roofs on top | Pruitt sold the works a tonic. They stopped sleeping, then they were replaced with springs | [plan](evidence/24.6-level-14-floors.png), [pictures](evidence/24.6-level-14-rooms.jpg) |
+| 15 | A hill dug full of holes by both sides, and what is left of the village | Both sides eat Pruitt's ration. Nobody remembers which side they are on | [plan](evidence/24.6-level-15-floors.png), [pictures](evidence/24.6-level-15-rooms.jpg) |
+
+| Rule | Level 13 | Level 14 | Level 15 |
+|---|---|---|---|
+| 3. Everything new is met safely first. In brackets: health lost of 100 by standing still for four seconds | PASS. Outlaw: asleep at the siding (0). Vultures: on a dead horse. Dynamiter: far off on the footbridge | PASS. Constable: under a lamp, his back to you (0). Stalker: along the roofs, long before you get there. Clockwork: unfinished on a bench | PASS. Infantryman: writing a letter (0). Flamer: across the wire. Patient: asleep in the first bed |
+| Nobody attacks while you stand where you arrive | PASS, 48 s | PASS, 50 s | PASS, 48 s |
+| 4. Something every 20 seconds, walked from start to exit | PASS, longest gap 17.5 s | PASS, 17.4 s | PASS, 7.9 s |
+| 6. One working machine that changes the place | PASS. The mine hoist: the wheels on the tower turn, and it takes you down | PASS. The great steam engine: three valves, then its hoist lifts you to the roofs | PASS. The field gun: two wheels lay it, one cord fires it, and the front of the bunker is gone |
+| 7. Quiet stretches | PASS. Siding, rooms over the hotel, vestry | PASS. Flusher's lodge, clock, keeper's room | PASS. Dugout, tunnel, last dry room |
+| 8. A ride | PASS. Cage 3.6 s, ore cart 16.5 s | PASS. Hoist, 9 m up, 4.9 s | None in this one |
+| 8. Changed when you come back | PASS. The street after the mine opens | PASS. The engine house, running | PASS. No man's land, with the hill open and shells falling |
+| 15. Safe room and warning | PASS | PASS | PASS |
+| Nobody gets stuck, every square tried | PASS, 1569 | PASS, 1532 | PASS, 1365 |
+| Doors, tried from both sides | PASS | PASS | PASS |
+| Boss falls to his trick | PASS | PASS | PASS |
+| Saving, loading, enemies finding you, a computer teammate, two players (machines and rides included) | PASS | PASS | PASS |
+
+Also changed: outlaws fire four shots instead of six, each a little weaker. Enemies no longer walk against a wall when you stand among furniture.
+
+Checked again: levels 2 to 12 from start to exit with their doors, bosses and teammates, the police with three players, and level 20.
+
+Known: the hardest meetings are the old workings in level 13 (19 to 66 health lost in four seconds of standing still between two outlaws) and the workshop in level 14 (52).
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the sounds by ear.
 
 ## 24.5, 30 December 2026
 

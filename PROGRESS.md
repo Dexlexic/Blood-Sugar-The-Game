@@ -8,6 +8,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
 | 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5. Levels 13 to 15 done in 24.6. Levels 16 to 19 done in 24.7, so all of 2 to 19 are done** |
 | 4 | 11. A second fire on every weapon | **Next.** The [plan](https://claude.ai/artifact/Hr7qEq8F6RECkHijs1DUPu) waits for an OK |
+| | A new opening for level 1 ([plan](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx), tab "The opening") | **Step one, the first seven scenes, done in 24.8.** Then the seed plant at night, then the three people who saw something |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
 | 7 | 5. Every enemy has its own way of behaving | Waiting |
@@ -15,6 +16,39 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.8, 30 December 2026
+
+### Level 1 begins in a new way: from the first second to the first fight
+
+Everything happens around you while you walk and look for yourself. No scene takes the camera or your feet. Pictures: [kitchen to phone](evidence/24.8-opening-1.jpg), [stick to binoculars](evidence/24.8-opening-2.jpg), [first fight](evidence/24.8-first-fight.jpg).
+
+| Scene | What was checked | Result |
+|---|---|---|
+| 1. Low | You start in your kitchen at 3.9 and falling. The juice in the fridge brings the number up and the room into focus. One juice is left for later | PASS |
+| 1. Low | Stand there and do nothing: Katlyn comes up the stairs and puts a juice in front of you. Leave that too, and the day still goes on | PASS |
+| 2. Your turn | You take the bong off the table yourself, and there is smoke to walk through. Nobody else holds it. If you stay away, Zak takes your turn | PASS |
+| 3. Mister Henderson | Three trucks go by your window, then he stands in your yard in slippers. He speaks when you come close. You can look at his arm | PASS |
+| 4. The phone | You pick it up and walk as far as the cord goes (3.5 m). Danny talks and hangs up. Outside: two slippers, nobody in them | PASS |
+| 5. The drive | The hockey stick is by the door. Three friends walk out by themselves and sit in the truck. The radio plays, then holds one note near the plant. A truck comes at you in the middle of the road | PASS |
+| 6. Hay bales | Binoculars go up and down when you like. All five things can be seen and each gets a line. Then it is evening | PASS, 5 of 5 |
+| 7. Flashlight | Two guards and a dog come over the tracks. If you stay down they are beside you before they notice (29 s). Won with the hockey stick alone, 97 of 100 health left | PASS |
+| 7. Flashlight | The paper can be read, your friends make a plan and go, the game saves, the village opens as before | PASS |
+| All | You can walk and look during every scene | PASS |
+| All | Walk straight out of the front door: your friends run after you and catch up | PASS |
+| All | Start again after dying in the fight: you are back at the bales in the evening, not in the kitchen | PASS |
+| All | Two players: as Brett and Justin, and as Katlyn and Zak with nobody playing Brett | PASS |
+| All | Three computer friends: playing Brett, and playing Zak | PASS |
+
+New: 22 spoken lines by the four (made with ElevenLabs), Mister Henderson and the guard (computer voices), a radio, a hum that gets a little stronger with every scene, a real window in the living room. There is no music before the first swing.
+
+Checked again: levels 2 to 19 from start to exit, with their doors, lifts, bosses, saving and computer teammates, and the rest of level 1 with Danny, the police and the seed plant.
+
+Not in this version: the rest of the new level 1. After the first fight it goes on as before.
+
+Known: in a game with other players they do not see the hockey stick in your hands, only the swing. "I'm getting my coat" does not change what Katlyn wears.
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the new sounds by ear.
 
 ## 24.7, 30 December 2026
 

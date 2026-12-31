@@ -1,11 +1,11 @@
 {
- "version": "24.7",
+ "version": "24.8",
  "news": [
-  "Levels 16 to 19 rebuilt: grand hotel, embassy and silo, mall, moon base",
-  "New voices for Katlyn, Justin and Zak",
-  "Almost every sound effect is new: guns, doors, monsters, machines",
-  "Every level from 2 to 19 is now a real place with several floors",
-  "This update is bigger than usual because of the new sounds"
+  "A new beginning for level 1: seven scenes, all in your own hands",
+  "Your friends get in the truck and come along",
+  "Binoculars at the hay bales: five things to spot at the seed plant",
+  "Hockey stick, by the front door",
+  "A first fight behind the bales, at night"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "f469fb308efb22870f88fdc7679fc08c6754dcb8a7ae69f4fa9662e936f19e88",
-   "size": 6705856,
-   "at": "files/blood-sugar.f469fb308e.pck"
+   "sha": "38949540a9cbbc330834a7d47ab34d37a1d84f18a41d948ecd54f5b526721c5d",
+   "size": 6774860,
+   "at": "files/blood-sugar.38949540a9.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -119,9 +119,9 @@
    "at": "files/people-14.09f175b67e.pck"
   },
   "parts/people-15.pck": {
-   "sha": "3baa3d47121a2f61a6f381093fea59fd712d6152d5ff79fc512b08c7f4b8ea64",
-   "size": 18234836,
-   "at": "files/people-15.3baa3d4712.pck"
+   "sha": "20bbbbc9f7b5c8859c0874ecfe7c6fb3f0df226a2bb2699da3e48e5476f562ab",
+   "size": 25058896,
+   "at": "files/people-15.20bbbbc9f7.pck"
   },
   "parts/people-16.pck": {
    "sha": "34bad403d068fd4162a0b3501db6728874c8866a11e0c7348e993e913106cbc8",
@@ -129,19 +129,19 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "b5420f98001f1911e7f4d8f5e50b7f85e4cccb7c30ea44ca90e1efe3508e887b",
-   "size": 83593612,
-   "at": "files/pictures.b5420f9800.pck"
+   "sha": "eda2d41653b848a1facdc58021bcf61e15db73104d8d8a7a7bd61410cee320d0",
+   "size": 83622904,
+   "at": "files/pictures.eda2d41653.pck"
   },
   "parts/sounds.pck": {
-   "sha": "2e75eb07f135544be7c6ea51512ea62f4e6daa7bd3aad01528ac14374e149470",
-   "size": 9100004,
-   "at": "files/sounds.2e75eb07f1.pck"
+   "sha": "1597bd4a8bdc7e2480fc81c17a02c36da853ed332a272554cf233a2670387fb3",
+   "size": 9590960,
+   "at": "files/sounds.1597bd4a8b.pck"
   },
   "parts/things-0.pck": {
-   "sha": "84fd2739f72874a547c7f1057544279367eeaa949b8230255d7618c6f0a1822d",
-   "size": 29302944,
-   "at": "files/things-0.84fd2739f7.pck"
+   "sha": "580a466ae3318d6bc5415bb15d8d73feb73f87c868baa7bb65dfb8dfa5d1d38e",
+   "size": 32688088,
+   "at": "files/things-0.580a466ae3.pck"
   },
   "parts/things-1.pck": {
    "sha": "69041c1377b2193288d73fb0d528381c2dcf39cfbc7c1c9a112afef44de4ec6a",
@@ -149,34 +149,34 @@
    "at": "files/things-1.69041c1377.pck"
   },
   "parts/things-2.pck": {
-   "sha": "ddc6d6ee3e58e20f91f42745305ed461a10a9d2649036e23092a7eaedbae69fb",
-   "size": 27636224,
-   "at": "files/things-2.ddc6d6ee3e.pck"
+   "sha": "69d9ba278200a54c390f329f7ab4bcff1fe579e2277139ec655b71a1d0381b4f",
+   "size": 27768732,
+   "at": "files/things-2.69d9ba2782.pck"
   },
   "parts/things-3.pck": {
-   "sha": "1d3d01595b248f4cc43d2f161d9ec504d2e444bca74eee570da94f7eb0d103f5",
-   "size": 52460060,
-   "at": "files/things-3.1d3d01595b.pck"
+   "sha": "88c62f496f37e00147e3df6d9da6f69ec28c7a5f7683695e50472d911e3e1570",
+   "size": 55474868,
+   "at": "files/things-3.88c62f496f.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "6a12bd27c5096eec915ae35fe4d1d8ad1974308bba61d952781b640256f9167f",
-   "size": 7159688,
-   "at": "files/voices-0.6a12bd27c5.pck"
+   "sha": "f55b7483e179f9edfaa827b85ff1b7eb51e5ba046853ed5a4eddbd0c31266f83",
+   "size": 7283400,
+   "at": "files/voices-0.f55b7483e1.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "c81a2578c1ee6ae861e315a20cae5d3a6e379e1693cd4f5eb8c9530494df56e3",
-   "size": 8633424,
-   "at": "files/voices-1.c81a2578c1.pck"
+   "sha": "9728cd56fcaa72961d5aa2a5d42e9b7ca714c1c4fd2d4d6a818cc2e6128f6415",
+   "size": 8784240,
+   "at": "files/voices-1.9728cd56fc.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "0510b7d86439876d61ed65ad9d253c44e8abf9fb2513953cc26aa8dd27d16c3e",
-   "size": 7930804,
-   "at": "files/voices-2.0510b7d864.pck"
+   "sha": "204793ac9d447508a1be5c481ca4d4aea665227770cf7c2a8cf125f75e0e891a",
+   "size": 8233356,
+   "at": "files/voices-2.204793ac9d.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "6e5ad676eab4853045843363f51ea6926901bdfb0363869f49f5a3ec4c7656de",
-   "size": 7825740,
-   "at": "files/voices-3.6e5ad676ea.pck"
+   "sha": "c2c8f85af2dfaedec69b765e88d8b83447901ca9b329114790b8a2b9f507f160",
+   "size": 8048628,
+   "at": "files/voices-3.c2c8f85af2.pck"
   }
  }
 }

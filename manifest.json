@@ -1,11 +1,11 @@
 {
- "version": "24.4",
+ "version": "24.5",
  "news": [
-  "Levels 6 to 9 rebuilt as real places: valley, ice camp, pyramid, arena",
-  "New rides: a raft, a sledge up a cliff, a stone lift, a lion's cage",
-  "Rock that looks like rock. Doors made of hides, stakes, snow and stone",
-  "All of Brett's lines are new, in Bread's own voice",
-  "Levels 10 to 19 still have the old layouts. 10 to 12 are next"
+  "Levels 10 to 12 rebuilt: the northmen's fjord, the castle, the pirate reef",
+  "Ride a longship off a crane and a galleon up to the fort",
+  "Drop the drawbridge, load the trebuchet, open the tide gate",
+  "Fixed: the stone lift in level 8 moved sideways and you could miss it",
+  "Levels 13 to 19 still have the old layouts. 13 to 15 are next"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "18e5bf79e86c7059f956efe281836a49620f3a905ac7fa9a7040a751a9742246",
-   "size": 6012860,
-   "at": "files/blood-sugar.18e5bf79e8.pck"
+   "sha": "0d8fe9bf5dba3a86d7184ee7ac667a80f4af624d2b808ebed22d6bb75db7f957",
+   "size": 6147148,
+   "at": "files/blood-sugar.0d8fe9bf5d.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -129,9 +129,9 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "dc964d00ae070fd72d03e57d2bc28323463cda0f3eda3abd4d2fc67509c8f5b9",
-   "size": 83112828,
-   "at": "files/pictures.dc964d00ae.pck"
+   "sha": "ce9be39a30c4a0f6c49309454c77de378e4891fd3bde0e2ca1813cc4cf0d391e",
+   "size": 83157884,
+   "at": "files/pictures.ce9be39a30.pck"
   },
   "parts/sounds.pck": {
    "sha": "33b1c7b2bce8b8721e1ab6ab4f9c6431475997803b28fc148d3c14b6816bcd42",

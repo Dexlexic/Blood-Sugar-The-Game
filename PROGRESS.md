@@ -6,7 +6,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 |---|---|---|
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
-| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4**. Next: 10 to 12 |
+| 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5**. Next: 13 to 15 |
 | 4 | 11. A second fire on every weapon | Waiting |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -15,6 +15,43 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 24.5, 30 December 2026
+
+### Levels 10 to 12 rebuilt: a fjord, a castle, a pirate harbour
+
+| Level | The place | What happened there | Pictures |
+|---|---|---|---|
+| 10 | A village on a fjord: beach, boathouses, street, watch hill, mead hall over it all | A merchant gave every ship one free crate. Nobody has slept in 31 days | [plan](evidence/24.5-level-10-floors.png), [pictures](evidence/24.5-level-10-rooms.jpg) |
+| 11 | A castle under siege: camp, tunnel, cellar, town, walls, keep, chapel, dungeon | The army went home, supper still on the fire, because they saw something fly | [plan](evidence/24.5-level-11-floors.png), [pictures](evidence/24.5-level-11-rooms.jpg) |
+| 12 | A harbour with a tide: quay, tavern, town, fort, smugglers' caves, the reef outside | They buy teeth. The captain is dead and still gives orders | [plan](evidence/24.5-level-12-floors.png), [pictures](evidence/24.5-level-12-rooms.jpg) |
+
+| Rule | Level 10 | Level 11 | Level 12 |
+|---|---|---|---|
+| 3. Everything new is met safely first. In brackets: health lost of 100 by standing still for four seconds | PASS. Viking: in the street (0). Archers: up on the watch hill (13). Skeletons: in the barrow (36) | PASS. Knights: across the yard (0). Crossbows: on the wall walk (19). Skeletons: in the dungeon (19) | PASS. Pirates: along the quay (0). Skeletons: in the caves (0). Bombardiers: in the fort (23) |
+| Nobody attacks while you stand where you arrive | PASS, 70 s | PASS, 70 s | PASS, 48 s |
+| 4. Something every 20 seconds, walked from start to exit | PASS, longest gap 12.8 s | PASS, 18.3 s | PASS, 14.3 s |
+| 6. One working machine that changes the place | PASS. A crane lifts a longship into the water | PASS. Two chains drop the drawbridge, then the trebuchet knocks a hole in the inner wall | PASS. A gate lets the tide out, so you can walk the harbour floor. A second one lets it back in |
+| 7. Quiet stretches | PASS. Beach, loft, last boathouse | PASS. Tunnel, bedrooms, last room | PASS. Cove, rooms over the tavern, last room |
+| 8. A ride | PASS. Longship across the fjord, 9.7 s | None in this one | PASS. The galleon comes up 4.5 m with the water, you on deck, 10.1 s |
+| 8. A disaster, changed when you come back | PASS. The harbour without its ship | PASS. The wall that is not there any more | PASS. The fort's own guns sink the galleon, and she stays down |
+| 15. Safe room and warning | PASS | PASS | PASS |
+| Nobody gets stuck, every square tried | PASS, 1315 | PASS, 1028 | PASS, 1451 |
+| Doors, tried from both sides | PASS | PASS | PASS |
+| Boss falls to his trick | PASS | PASS | PASS |
+| Saving, loading, enemies finding you, a computer teammate, two players (machines and rides included) | PASS | PASS | PASS |
+
+The first view on arriving: [levels 10, 11 and 12](evidence/24.5-first-views.jpg).
+
+### Fixed
+
+The stone lift in level 8 and the lion's cage in level 9 slid 1.5 m sideways when they were let go. In level 8 that left a gap you could fall through. PASS: walked and ridden again alone, with a computer teammate and with two players.
+
+Checked again: levels 2 to 9 from start to exit, and all their doors. All pass.
+
+Known: the hardest first meetings are the mead hall (51), the great hall (57) and the tavern (58). They come after easier ones.
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the sounds by ear.
 
 ## 24.4, 30 December 2026
 

@@ -7,7 +7,7 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 1 | 10. Reload, aim, lean | **Done in 23.5** |
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
 | 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5. Levels 13 to 15 done in 24.6. Levels 16 to 19 done in 24.7, so all of 2 to 19 are done** |
-| 4 | 11. A second fire on every weapon | **Next.** The [plan](https://claude.ai/artifact/Hr7qEq8F6RECkHijs1DUPu) waits for an OK |
+| 4 | 11. A second fire on every weapon ([plan](https://claude.ai/artifact/Hr7qEq8F6RECkHijs1DUPu)) | **Done in 25.0** |
 | | A new opening for level 1 ([plan](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx), tab "The opening") | **Step one, the first seven scenes, done in 24.8.** Then the seed plant at night, then the three people who saw something |
 | 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
 | 6 | 2. One level flows into the next | Waiting |
@@ -16,6 +16,31 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 9 | 14. Things that break, things to use, blood | Waiting |
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
+
+## 25.0, 31 December 2026
+
+### Feature 11: a second fire on every weapon
+
+Mouse wheel click, or Y on a controller. New: the burst of the Rotary Cannon and the flare of the long rifle. The other ten do what they did.
+
+| Test from the plan | What was measured | Result |
+|---|---|---|
+| Every weapon has one | All twelve fired in a row. [Pictures](evidence/25.0-all-twelve.jpg) | PASS |
+| Cost and wait are right | All twelve cost exactly what the plan says. Longest difference in the wait: 0.05 s | PASS |
+| The screen tells the truth | Name and price, grey when you cannot pay, bar while it rests, for all twelve. [Pictures](evidence/25.0-line.jpg) | PASS |
+| Never below zero | One round less than it costs: a click, nothing fired, nothing taken | PASS |
+| A flare lights a dark room | It burns 20 s where it stuck, and 6 s on whoever it hits. [Before and after](evidence/25.0-flare.jpg) | PASS |
+| The barrels have to cool | 40 bolts in 1.00 s, then no shot for 3.0 s with the trigger held | PASS |
+| The reload rule holds | The second fire stops a reload at once and no round is lost. The freezer and the arc cannon need everything the gun holds, so there a reload runs on until it can be paid | PASS |
+| Two players | Each sees and hears all twelve of the other's. [Pictures](evidence/25.0-two-players.jpg) | PASS |
+| Controller | Y fires it, with simulated button presses | PASS |
+
+Computer friends use it when three or more enemies stand close together, at your price, and never on one or two.
+Changed besides: the needler, the shotgun and the railgun no longer fire a smaller second shot when the gun is nearly empty; they click. Long ammo numbers no longer run into each other.
+
+Fixed on the way: a computer friend who went round a corner to reload could stay there for the rest of the fight. They step back out now.
+
+Not tested: a real controller, a Steam Deck, a Windows PC, a game over the internet, the four new sounds by ear.
 
 ## 24.9, 31 December 2026
 

@@ -1,11 +1,11 @@
 {
- "version": "24.9",
+ "version": "25.0",
  "news": [
-  "Smoother opening with more guidance; a runaway truck, then the paper",
-  "Seed plant: a reason you can't reach the doctor, guards come by truck",
-  "Red marks show which side you are being shot from",
-  "Chicago checked room by room; hidden doors and fake walls gone, all levels",
-  "Posts and walls are solid; no more see-through bosses"
+  "Every weapon has a second fire: wheel click, or Y on a controller",
+  "Rotary Cannon: spin it up, let go, 40 bolts in one second",
+  "Long rifle: a flare that sticks, lights the room and burns",
+  "A line under the ammo shows what it costs, and a bar when it is ready",
+  "Your friends and the computer players use it too"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "9ac49ae0a391a90795d34dcf51e902f8ef92e78dd80ccd84a95088a6250bf993",
-   "size": 6927476,
-   "at": "files/blood-sugar.9ac49ae0a3.pck"
+   "sha": "147767bb9691857d9293b9db48ec2c69e64fe3c50606287a86c736f39d33df22",
+   "size": 6940252,
+   "at": "files/blood-sugar.147767bb96.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -134,9 +134,9 @@
    "at": "files/pictures.eda2d41653.pck"
   },
   "parts/sounds.pck": {
-   "sha": "1597bd4a8bdc7e2480fc81c17a02c36da853ed332a272554cf233a2670387fb3",
-   "size": 9590960,
-   "at": "files/sounds.1597bd4a8b.pck"
+   "sha": "356d88392aacb3e6d2acbd7854f5265687be3c620fd192fd18806ad49527710f",
+   "size": 9728064,
+   "at": "files/sounds.356d88392a.pck"
   },
   "parts/things-0.pck": {
    "sha": "580a466ae3318d6bc5415bb15d8d73feb73f87c868baa7bb65dfb8dfa5d1d38e",

@@ -1,11 +1,11 @@
 {
- "version": "24.8",
+ "version": "24.9",
  "news": [
-  "A new beginning for level 1: seven scenes, all in your own hands",
-  "Your friends get in the truck and come along",
-  "Binoculars at the hay bales: five things to spot at the seed plant",
-  "Hockey stick, by the front door",
-  "A first fight behind the bales, at night"
+  "Smoother opening with more guidance; a runaway truck, then the paper",
+  "Seed plant: a reason you can't reach the doctor, guards come by truck",
+  "Red marks show which side you are being shot from",
+  "Chicago checked room by room; hidden doors and fake walls gone, all levels",
+  "Posts and walls are solid; no more see-through bosses"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "38949540a9cbbc330834a7d47ab34d37a1d84f18a41d948ecd54f5b526721c5d",
-   "size": 6774860,
-   "at": "files/blood-sugar.38949540a9.pck"
+   "sha": "9ac49ae0a391a90795d34dcf51e902f8ef92e78dd80ccd84a95088a6250bf993",
+   "size": 6927476,
+   "at": "files/blood-sugar.9ac49ae0a3.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -159,24 +159,24 @@
    "at": "files/things-3.88c62f496f.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "f55b7483e179f9edfaa827b85ff1b7eb51e5ba046853ed5a4eddbd0c31266f83",
-   "size": 7283400,
-   "at": "files/voices-0.f55b7483e1.pck"
+   "sha": "2aa9a7d48daccc7f3a31a6cbead4342a7bce907b1994b208816f4b66e7ea9c50",
+   "size": 7430064,
+   "at": "files/voices-0.2aa9a7d48d.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "9728cd56fcaa72961d5aa2a5d42e9b7ca714c1c4fd2d4d6a818cc2e6128f6415",
-   "size": 8784240,
-   "at": "files/voices-1.9728cd56fc.pck"
+   "sha": "ca603c18de0c639f5ea60d2a2867ab91900cee0076a5a7f6bb6c77a76cb33d6a",
+   "size": 8898936,
+   "at": "files/voices-1.ca603c18de.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "204793ac9d447508a1be5c481ca4d4aea665227770cf7c2a8cf125f75e0e891a",
-   "size": 8233356,
-   "at": "files/voices-2.204793ac9d.pck"
+   "sha": "2be811af427277ead46fc0a5c7c9040f50a2359ae22b7718b3edab22e3d99d60",
+   "size": 8324884,
+   "at": "files/voices-2.2be811af42.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "c2c8f85af2dfaedec69b765e88d8b83447901ca9b329114790b8a2b9f507f160",
-   "size": 8048628,
-   "at": "files/voices-3.c2c8f85af2.pck"
+   "sha": "a5471831ebbea5b78ea9ecc1b928df25ff831aa9e073df81182d9da113c27602",
+   "size": 8207412,
+   "at": "files/voices-3.a5471831eb.pck"
   }
  }
 }

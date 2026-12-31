@@ -17,6 +17,43 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 10 | 12. Salvage, upgrades, kits | Waiting |
 | 11 | 16. Mutators | Waiting |
 
+## 24.9, 31 December 2026
+
+### Everything Bread asked for after playing 24.8, and a hunt for walls that are only pictures
+
+| What was asked | What was checked | Result |
+|---|---|---|
+| The opening did not run smoothly | Longest pause in the whole opening: 317 ms before, 25 ms now (on a test machine without a graphics card) | PASS |
+| More guidance, no waiting for Katlyn to start talking | Every scene has an objective and a marker; nothing waits for a friend. [Pictures](evidence/24.9-opening.jpg) | PASS |
+| Friends walked through the pool table | They walk round tables | PASS |
+| Trucks at the hay bales as if time is sped up | They drive at normal speed | PASS |
+| A runaway truck hits the two guards, then you take the paper | Alone, two players, and with three computer friends | PASS |
+| Seed plant: a reason you can't reach the doctor, no hostages | He is behind safety glass in bin 4's elevator, panics at the patient number and goes down. [Pictures](evidence/24.9-seed-plant.jpg) | PASS |
+| Guards come in a truck | Three trucks, 12 guards, all step out of them; then bin 4 opens | PASS |
+| Show where you are being shot from | Red marks in front, right, left and behind, gone after 1.5 s. [Pictures](evidence/24.9-damage-marks.jpg) | PASS |
+| Dead enemies hanging in the air | Bodies fall to the floor. Left over: about 1 in 35 in level 2 and 1 in 70 in level 9 comes to rest slightly too high | PASS, with that rest |
+| Blocks stop the puzzle | The block puzzles in all levels can be solved | PASS |
+| Room signs through floors, spikes at the goo plant, the disc behind a console (levels 2 and 5) | Moved or cut to their own floor | PASS |
+| Chicago: a wall that blocks a door and can be walked through | A distant tower stood in the soda fountain. It is gone | PASS |
+| Chicago: double check the level | Every room looked at in 60 pictures. Also fixed: a black sheet across two stairs, two cellar doors and the kitchen stairs behind fake walls, the door to the roof bricked up, windows. [Pictures](evidence/24.9-chicago.jpg) | PASS |
+| See through parts of bosses and enemies | All 103 characters checked from eight sides. Open or inside-out surfaces are now drawn solid. [Before and after](evidence/24.9-see-through.jpg) | PASS |
+
+The same faults in other levels:
+
+| What | Where | Result |
+|---|---|---|
+| Fake walls across stairs and shafts | 3, 4, 5, 11, 13, 16, 17, 18 | gone |
+| Outside walls upstairs that you could walk through and fall from | 9, 11, 13, 14, 16, 17 | solid |
+| Doors partly hidden by a drawn wall | boathouses (10), fort (12), theatre stage (14). [Pictures](evidence/24.9-doors.jpg) | clear |
+| Posts, pillars, shelves, curtains and rocks you could walk through | over 300, levels 2 to 18 | solid, and enemies and friends walk round them |
+| Posters and screens on upper floors that could not be used | 3 to 19 | work |
+
+Checked again: levels 3 to 19 from start to exit with doors, lifts, chases, saving and bosses; two players in levels 3, 10, 14 and 16.
+
+Known: enemies and bosses take about 12 percent longer to draw when 16 of them fill the screen (test machine). Level 14 has one walk of 21 seconds with nothing happening (the aim is 20), level 17 one of 20.1.
+
+Not tested: a real controller, a real Steam Deck, a real Windows PC, playing over the internet, and the new sounds by ear.
+
 ## 24.8, 30 December 2026
 
 ### Level 1 begins in a new way: from the first second to the first fight

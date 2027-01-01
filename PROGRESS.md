@@ -19,7 +19,32 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | | The 14 signature puzzles, one in each level from 6 to 19 ([plan](https://claude.ai/artifact/6kArGKd9kDEJmh8XuLcwiR)) | **Done in 26.0** |
 | | A second puzzle in each level from 6 to 19 | **Done in 26.1** |
 | | Elevators between levels 2 to 5 | **Done in 26.1** |
+| | A realistic look, level 1 (the old look stays in the options) | **Done in 26.2**, the other levels wait for your verdict |
 | | One story through all 20 levels, the walk home and the last scene ([text](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx)) | **Done in 26.0** |
+
+## 26.2, 1 January 2027
+
+### The realistic look for level 1, and everything Bread found while playing 26.0 and 26.1
+
+| What | What was checked | Result |
+|---|---|---|
+| Realistic look, level 1 | Photographed surfaces, real light for each time of day, grass, sharper house fronts and trucks. CLASSIC is in DISPLAY OPTIONS. [Pictures](evidence/26.2-realistic.jpg) | PASS |
+| Voices follow whoever is speaking | The sound is carried by the person, not by a spot on the ground | PASS |
+| Dr. Pruitt at the seed plant no longer jumps | His place is measured through the whole scene | PASS |
+| The two guards at the hay bales | They come out from behind the building and are still walking when the truck hits them. Nobody talks after being hit, and nobody cracks a joke into the scene. Alone and with two players | PASS |
+| Flashlights | They drop, lie there and light the snow. [Pictures](evidence/26.2-flashlight.jpg) | PASS |
+| Gunshots scare people | They duck or run, then calm down | PASS |
+| Enemies vanishing for a moment | A crouching enemy was skipped while drawing. 1250 crouches, all drawn; the old version fails all 1250 | PASS |
+| Bodies stretching | Skin and joints of 113 figures softened. 1344 moments of deaths measured: 13 cm at most, it was up to 80 cm. Asked of it was 11 cm, 41 moments are a little over | PASS with a remark |
+| Flickering surfaces | Levels 2 to 18: from about 2500 square metres of surfaces lying in each other to about 150, half of that far off in the dunes of level 8. Levels 1 and 20 are too large for this measurement | PASS, levels 1, 19 and 20 not measured |
+| A fence round Dr. Pruitt at the portals, levels 5 to 19 | Nobody gets to him from any side, a shot makes him run, then the gate opens. Its walls end at the ceiling, so nothing sticks up into the floor above. [Pictures 1](evidence/26.2-fences-1.jpg), [2](evidence/26.2-fences-2.jpg) | PASS |
+| Objectives | All 133 are 50 characters or less. O, or holding VIEW, hides and shows them. The long text is on the map. [Picture](evidence/26.2-objectives.jpg) | PASS |
+| The friends lobby | START FROM THE BEGINNING is there and chosen by itself, LOAD A SAVED GAME is called what it is, a new game no longer writes over a saved one, and the page fits the screen with five players. [Pictures](evidence/26.2-lobby.jpg) | PASS |
+| Moving mouths | The people who talk move their lips while they do | PASS |
+| Every level can be finished | A test player walks levels 3 to 19 from start to exit | PASS |
+| Something happens every 20 seconds of walking | Longer in level 7 (20.7 s), level 11 (26.1 s) and level 17 (23.6 s), as before | FAIL in those three |
+
+Not tested: a real controller, a Steam Deck, a Windows PC, a real graphics card, a game over the internet, any sound by ear.
 
 ## 26.1, 1 January 2027
 

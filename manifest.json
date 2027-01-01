@@ -1,10 +1,11 @@
 {
- "version": "26.1",
+ "version": "26.2",
  "news": [
-  "Levels 2 to 5 are joined by elevators you ride, up and down",
-  "The time portal from level 5 into level 6 stays",
-  "A second puzzle in every level from 6 to 19, 14 new ones",
-  "Sundial, powder trail, periscope, set list and more"
+  "Level 1 has a realistic new look. CLASSIC is still there: DISPLAY OPTIONS",
+  "Friends lobby: START FROM THE BEGINNING, or LOAD A SAVED GAME",
+  "Dr. Pruitt stands behind a fence at every portal until he runs",
+  "Short objectives. O hides them (controller: hold VIEW)",
+  "Mouths move, voices follow. No more stretched bodies or flickering walls"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -13,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "9acff78e1165a5fc6a76d4b58a3854c87bada1cd25366e143c256bd13d5892d8",
-   "size": 8140396,
-   "at": "files/blood-sugar.9acff78e11.pck"
+   "sha": "cf9b2fd6ccbd14109ddcd753f776ad3958b64214a674c452c8cd2a37cf2250a7",
+   "size": 20221712,
+   "at": "files/blood-sugar.cf9b2fd6cc.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -36,6 +37,11 @@
    "sha": "dd5d6aed5919371f1f81173ab024c55736a4e3e2af73037e668124eb7b60cf4f",
    "size": 332020,
    "at": "files/fronts-02.dd5d6aed59.pck"
+  },
+  "parts/mouths.pck": {
+   "sha": "f3ae1ba1cb0ff0484ebf0640dd04c39332632dad57fc2bc17dd5cffd03efeb92",
+   "size": 49115512,
+   "at": "files/mouths.f3ae1ba1cb.pck"
   },
   "parts/music.pck": {
    "sha": "886dafc79cac7b5d78fe150eb6d4dc414d2476b10f3d476f4ed72f4acf12c6ff",
@@ -131,6 +137,31 @@
    "sha": "8cf3a449a634cb45ad2b8e7bb2a732d43aca426db58b6857484a0edf015b076f",
    "size": 80452712,
    "at": "files/pictures.8cf3a449a6.pck"
+  },
+  "parts/real-0.pck": {
+   "sha": "0a7159083fe8a80f555cfedabc14283c92cc02ce6c77ccba0426d88d4f160139",
+   "size": 35206248,
+   "at": "files/real-0.0a7159083f.pck"
+  },
+  "parts/real-1.pck": {
+   "sha": "acdb8c1491dcd8260acd9f3fa5beb9587c23099e111732fce181c9e7c9643877",
+   "size": 41732720,
+   "at": "files/real-1.acdb8c1491.pck"
+  },
+  "parts/real-2.pck": {
+   "sha": "de4a162e2241e6af2179991f6732e80ba925c7b12e3497e7bb8f22c9bcf85ad9",
+   "size": 55305092,
+   "at": "files/real-2.de4a162e22.pck"
+  },
+  "parts/real-3.pck": {
+   "sha": "87db2372cdfece0f1fec2bcb6dd7d528a527daf9d58346acc147a56c5e032480",
+   "size": 46621448,
+   "at": "files/real-3.87db2372cd.pck"
+  },
+  "parts/real-4.pck": {
+   "sha": "44d5b87b76dfef4a927bfc68f3353b0f0da234491a4714abc08a9844dde1464e",
+   "size": 49297360,
+   "at": "files/real-4.44d5b87b76.pck"
   },
   "parts/sounds.pck": {
    "sha": "1cd1aed5acaa6b91843d53991d3968ec9aff76581a703f7e90d7a83ce218cc0e",

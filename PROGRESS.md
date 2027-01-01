@@ -17,7 +17,26 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 10 | 12. Salvage, upgrades, kits | **Done in 26.0** |
 | 11 | 16. Mutators | **Done in 26.0** |
 | | The 14 signature puzzles, one in each level from 6 to 19 ([plan](https://claude.ai/artifact/6kArGKd9kDEJmh8XuLcwiR)) | **Done in 26.0** |
+| | A second puzzle in each level from 6 to 19 | **Done in 26.1** |
+| | Elevators between levels 2 to 5 | **Done in 26.1** |
 | | One story through all 20 levels, the walk home and the last scene ([text](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx)) | **Done in 26.0** |
+
+## 26.1, 1 January 2027
+
+### Elevators between levels 2 to 5, and a second puzzle in every level from 6 to 19
+
+| What | What was checked | Result |
+|---|---|---|
+| Elevators | Levels 2, 3 and 4 start and end in an elevator you ride, level 5 starts in one. You can ride back up. The view stays yours. Alone in all four, two players riding together in levels 2 and 4. [Pictures](evidence/26.1-elevators.jpg) | PASS |
+| Level 5 into 6 | Still the time portal, with the chase before it | PASS |
+| A second puzzle, levels 6 to 19 | Footprints, the ice, four jars, the sundial, riddles, the lineage, the powder trail, the wanted poster, the paper round, the periscope, the set list, the numbers station, mall hits, the core samples. Each solved alone, and by two players with the same outcome for both. [Pictures](evidence/26.1-puzzles.jpg) | PASS |
+| The first puzzles | All 14 solved again, alone | PASS |
+| Every level can be finished | A test player walks levels 3 to 19 from start to exit | PASS |
+| Something happens every 20 seconds of walking | Longer in level 7 (20.7 s), level 11 (26.1 s) and level 17 (23.5 s), as in 26.0 | FAIL in those three |
+
+Six of the new puzzles take the place of an older task: the ice (floes, level 7), the sundial (four lamps, level 9), the powder trail (pushing the barrel, level 12), the periscope (church bells, level 15), the set list (piano keys, level 16), the numbers station (four radios, level 17).
+
+Not tested: a real controller, a Steam Deck, a Windows PC, a game over the internet, any sound or tune by ear.
 
 ## 26.0, 31 December 2026
 

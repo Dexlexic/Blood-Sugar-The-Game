@@ -1,11 +1,10 @@
 {
- "version": "26.0",
+ "version": "26.1",
  "news": [
-  "A puzzle in every level from 6 to 19, and a story that runs through all 20",
-  "Kaeli is playable. New Brett. The mayor can be spared, or not",
-  "No more respawning: hold use for 10 seconds to get a friend back up",
-  "Smarter enemies, breakable rooms, a workbench with 36 weapon kits",
-  "New menus and lettering, and an ending you walk yourself"
+  "Levels 2 to 5 are joined by elevators you ride, up and down",
+  "The time portal from level 5 into level 6 stays",
+  "A second puzzle in every level from 6 to 19, 14 new ones",
+  "Sundial, powder trail, periscope, set list and more"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +13,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "f800d59897419b8c581ec80f3bd398fe2add81ba04277641d204119c17ece2db",
-   "size": 7936788,
-   "at": "files/blood-sugar.f800d59897.pck"
+   "sha": "9acff78e1165a5fc6a76d4b58a3854c87bada1cd25366e143c256bd13d5892d8",
+   "size": 8140396,
+   "at": "files/blood-sugar.9acff78e11.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -129,9 +128,9 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "9c48b49aaee1e38a49d353d37b9b147da583214ad0ee67dfc8c7ee259fcdc7fe",
-   "size": 80380316,
-   "at": "files/pictures.9c48b49aae.pck"
+   "sha": "8cf3a449a634cb45ad2b8e7bb2a732d43aca426db58b6857484a0edf015b076f",
+   "size": 80452712,
+   "at": "files/pictures.8cf3a449a6.pck"
   },
   "parts/sounds.pck": {
    "sha": "1cd1aed5acaa6b91843d53991d3968ec9aff76581a703f7e90d7a83ce218cc0e",

@@ -22,6 +22,27 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | | A realistic look, level 1 (the old look stays in the options) | **Done in 26.2**, the other levels wait for your verdict |
 | | One story through all 20 levels, the walk home and the last scene ([text](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx)) | **Done in 26.0** |
 
+## 26.3, 1 January 2027
+
+### Bosses that move, things of their own time, less lag in co-op, and a search of every map
+
+| What | What was checked | Result |
+|---|---|---|
+| Boss movement | All 22 bosses wind up, lean, recover, limp and fall, each in its own way. All bosses with a trick beaten again in test fights. [Before and after](evidence/26.3-bosses.jpg) | PASS |
+| The T. rex in level 6 | It sometimes stood still and never roared again, so it could not be beaten. 24 fights out of 24 now end | PASS |
+| Save points and pickups, levels 6 to 19 | Each period has its own, and they still do what they did. [Pictures](evidence/26.3-save-points.jpg) | PASS |
+| Co-op lag | Two games on one machine with imitated Wi-Fi. Friends were shown 259 to 263 ms behind and are now 72 to 78 ms behind, enemies 60 ms. Unevenness of movement went from up to 44 % to 1 %. From a shot to the enemy falling: 113 ms, now 64 ms | PASS |
+| Slime pit in level 3 | You could look through its sides into the room below. The same in levels 4, 5 and 11. Closed. [Picture](evidence/26.3-slime-pit.jpg) | PASS |
+| Every map searched | A camera stood in every room of levels 2 to 19, in all 251 buildings and all over the town: about 4,000 pictures looked at, and two measurements, one for surfaces you can see through and one for surfaces that flicker | PASS with a remark |
+| Found and fixed in levels 2 to 19 | Cliffs and walls without a back (6 to 17), a missing wall in Berlin, a palm through the fort floor, a pillar and a booth that came through a wall, light lines in round lids, a flat patch in the sky, broken stripes in the mall | PASS |
+| Found and fixed in the town | Branches growing through house walls (164 trees moved a little), lines of sunlight across floors, doorways without a frame, wallpaper flickering with the siding, a see-through porch at the curling club, mirrored writing on the fire engine, sidewalks flickering with driveways, square patches in the snow. [Before and after](evidence/26.3-town.jpg) | PASS |
+| Every level can be finished | A test player walks levels 3 to 19 from start to exit | PASS |
+| Something happens every 20 seconds of walking | Longer in level 7 (20.7 s), level 11 (26.0 s) and level 17 (23.5 s), as before | FAIL in those three |
+
+Remark: in a few big shops and barns a thin strip along the top of one wall is a little too bright when the sun is low. In the village, one part (about 70 by 990 m) was measured again after the repairs: 332 small places still have surfaces within a few millimetres of each other. About half have the same picture on both, the others are at most half a square metre each. The dunes of level 8 still have far-off surfaces that touch, both with the same picture.
+
+Not tested: a real controller, a Steam Deck, a Windows PC, a real graphics card, two real computers, a game over the internet, any sound by ear.
+
 ## 26.2, 1 January 2027
 
 ### The realistic look for level 1, and everything Bread found while playing 26.0 and 26.1

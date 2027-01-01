@@ -1,11 +1,11 @@
 {
- "version": "26.2",
+ "version": "26.3",
  "news": [
-  "Level 1 has a realistic new look. CLASSIC is still there: DISPLAY OPTIONS",
-  "Friends lobby: START FROM THE BEGINNING, or LOAD A SAVED GAME",
-  "Dr. Pruitt stands behind a fence at every portal until he runs",
-  "Short objectives. O hides them (controller: hold VIEW)",
-  "Mouths move, voices follow. No more stretched bodies or flickering walls"
+  "All 22 bosses move properly: they wind up, lean, stagger and fall",
+  "Save points and pickups of their own time in levels 6 to 19",
+  "Co-op: friends and enemies move smoothly, with much less lag",
+  "The T. rex in level 6 no longer freezes, so the fight always ends",
+  "Every room of every map searched: see-through pits and walls fixed"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "cf9b2fd6ccbd14109ddcd753f776ad3958b64214a674c452c8cd2a37cf2250a7",
-   "size": 20221712,
-   "at": "files/blood-sugar.cf9b2fd6cc.pck"
+   "sha": "fc895d168ea2ce151d4d193606493fe89ea679c878ffa5b74544550a21e38ec8",
+   "size": 20661924,
+   "at": "files/blood-sugar.fc895d168e.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -133,10 +133,15 @@
    "size": 41442720,
    "at": "files/people-16.34bad403d0.pck"
   },
+  "parts/period.pck": {
+   "sha": "a3de17ee4b2a8986e2481ab20cd2fd4c27874f2ed1dded4c40c54da21cdc684e",
+   "size": 86479136,
+   "at": "files/period.a3de17ee4b.pck"
+  },
   "parts/pictures.pck": {
-   "sha": "8cf3a449a634cb45ad2b8e7bb2a732d43aca426db58b6857484a0edf015b076f",
-   "size": 80452712,
-   "at": "files/pictures.8cf3a449a6.pck"
+   "sha": "bc250d1a214f2f05691f58d777691be535282f4be981a627c6ffdf25abdb61f8",
+   "size": 80452232,
+   "at": "files/pictures.bc250d1a21.pck"
   },
   "parts/real-0.pck": {
    "sha": "0a7159083fe8a80f555cfedabc14283c92cc02ce6c77ccba0426d88d4f160139",

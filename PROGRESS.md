@@ -19,8 +19,28 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | | The 14 signature puzzles, one in each level from 6 to 19 ([plan](https://claude.ai/artifact/6kArGKd9kDEJmh8XuLcwiR)) | **Done in 26.0** |
 | | A second puzzle in each level from 6 to 19 | **Done in 26.1** |
 | | Elevators between levels 2 to 5 | **Done in 26.1** |
-| | A realistic look, level 1 (the old look stays in the options) | **Done in 26.2**, the other levels wait for your verdict |
+| | A realistic look, level 1 (the old look stays in the options) | **Level 1 done in 26.2, all 20 levels in 26.4** |
 | | One story through all 20 levels, the walk home and the last scene ([text](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx)) | **Done in 26.0** |
+
+## 26.4, 1 January 2027
+
+### No more invisible walls, the realistic look everywhere, and a different fight with every boss
+
+| What | What was checked | Result |
+|---|---|---|
+| The invisible wall in level 15 | The field ended at the edge of the map with nothing drawn there. Now sandbags and barbed wire along every edge. Also fixed there: a floating tank, a hill running through the ruined house, unseen posts in the church. [Pictures](evidence/26.4-edges.jpg) | PASS |
+| Invisible walls in all 20 levels | A new check stands on every half metre of every level, 2 million spots in the village alone, and reports where something stops you that is not drawn. Open edges got fences, rocks, walls or sandbags, and blocks that were bigger than their thing now fit it. What is left are spots of half a metre or so beside things you can see | PASS |
+| The seed plant, level 1 | The grain bins at the back had one big unseen block around their legs. Gone, and so is a black line across the snow | PASS |
+| Bright strip along the ceiling of shops | Gone in the two shops where it showed | PASS |
+| Flicker in the town | Measured in nine parts. What is left is between surfaces with the same picture, or a few millimetres of pavement | PASS with a remark |
+| Realistic look, levels 2 to 20 | Every room looked at. OPTIONS, DISPLAY, GRAPHICS switches back to the classic look for all levels. [Pictures](evidence/26.4-realistic.jpg) | PASS |
+| Ordinary enemies | All 56 kinds walk, stagger and fall with weight. Two players see the same moves | PASS |
+| Boss fights | Every boss is beaten in its own way, and "stun him with something in the room, then shoot" is gone. A test player fought all 19. Once in 8 fights it did not get the chief in level 2 down in 200 seconds. [Pictures](evidence/26.4-boss-fights.jpg) | PASS with a remark |
+| The bull in level 8 | He could run through his own fence and the fight never ended. 4 fights of 4 end now | PASS |
+| Every level can be finished | A test player walks levels 2 to 19 from start to exit, with everything together | PASS |
+| Two players | The opening, reviving, going back to the save, enemy moves, and the bosses of levels 8 and 15 | PASS |
+| Something happens every 20 seconds of walking | Longer in level 7 (20.7 s), level 11 (26.1 s) and level 17 (23.6 s), as before | FAIL in those three |
+| Not tested | A real graphics card, Windows, a Steam Deck, a real controller, a game over the internet | |
 
 ## 26.3, 1 January 2027
 

@@ -1,11 +1,11 @@
 {
- "version": "26.3",
+ "version": "26.4",
  "news": [
-  "All 22 bosses move properly: they wind up, lean, stagger and fall",
-  "Save points and pickups of their own time in levels 6 to 19",
-  "Co-op: friends and enemies move smoothly, with much less lag",
-  "The T. rex in level 6 no longer freezes, so the fight always ends",
-  "Every room of every map searched: see-through pits and walls fixed"
+  "Every boss is now beaten in its own way: no more stun and shoot",
+  "Every level walked for invisible walls: gone, or a fence, rocks, sandbags",
+  "Level 15, the trenches, cleaned up from one end to the other",
+  "The realistic look is now in all 20 levels (OPTIONS, DISPLAY, GRAPHICS)",
+  "All 56 kinds of ordinary enemies move, stagger and fall more naturally"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "fc895d168ea2ce151d4d193606493fe89ea679c878ffa5b74544550a21e38ec8",
-   "size": 20661924,
-   "at": "files/blood-sugar.fc895d168e.pck"
+   "sha": "dd22f058dc062c8160a112db842e94eed1264522830b795846c595ea74d3bad2",
+   "size": 21918428,
+   "at": "files/blood-sugar.dd22f058dc.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -144,29 +144,54 @@
    "at": "files/pictures.bc250d1a21.pck"
   },
   "parts/real-0.pck": {
-   "sha": "0a7159083fe8a80f555cfedabc14283c92cc02ce6c77ccba0426d88d4f160139",
-   "size": 35206248,
-   "at": "files/real-0.0a7159083f.pck"
+   "sha": "2c1ef1333e4070a6ffacc6329dbdbe666ff8124af035ff6b310790545d678aae",
+   "size": 58699124,
+   "at": "files/real-0.2c1ef1333e.pck"
   },
   "parts/real-1.pck": {
-   "sha": "acdb8c1491dcd8260acd9f3fa5beb9587c23099e111732fce181c9e7c9643877",
-   "size": 41732720,
-   "at": "files/real-1.acdb8c1491.pck"
+   "sha": "fa47e32c33341892cdfc1c8018ee5068ce80410cee588df1f411331071bd3f52",
+   "size": 70579424,
+   "at": "files/real-1.fa47e32c33.pck"
   },
   "parts/real-2.pck": {
-   "sha": "de4a162e2241e6af2179991f6732e80ba925c7b12e3497e7bb8f22c9bcf85ad9",
-   "size": 55305092,
-   "at": "files/real-2.de4a162e22.pck"
+   "sha": "005b1dd2d45ee606ad788ad356fbd2ed8c2b981d50aefd1189fecd4ef96e9723",
+   "size": 81731948,
+   "at": "files/real-2.005b1dd2d4.pck"
   },
   "parts/real-3.pck": {
-   "sha": "87db2372cdfece0f1fec2bcb6dd7d528a527daf9d58346acc147a56c5e032480",
-   "size": 46621448,
-   "at": "files/real-3.87db2372cd.pck"
+   "sha": "269bb138edee918884a5d26acbf4717c17143e013fa7ede82e0aab2ea2eef9d1",
+   "size": 48184880,
+   "at": "files/real-3.269bb138ed.pck"
   },
   "parts/real-4.pck": {
-   "sha": "44d5b87b76dfef4a927bfc68f3353b0f0da234491a4714abc08a9844dde1464e",
-   "size": 49297360,
-   "at": "files/real-4.44d5b87b76.pck"
+   "sha": "6153c7d064644056a2888bf88fe6e041f6031a99c14f1ea7b3e798f3b654131a",
+   "size": 56688308,
+   "at": "files/real-4.6153c7d064.pck"
+  },
+  "parts/real-5.pck": {
+   "sha": "02c39de3bc66420b2eef8e55184033bbe24b87a8ddf9116cb258fd95f964caaa",
+   "size": 58005468,
+   "at": "files/real-5.02c39de3bc.pck"
+  },
+  "parts/real-6.pck": {
+   "sha": "8c0a7959f2d48e7e444664c8729284b7747090e84ce0f5b7b30a71c6a87ef0df",
+   "size": 41661616,
+   "at": "files/real-6.8c0a7959f2.pck"
+  },
+  "parts/real-7.pck": {
+   "sha": "a58353700ad5badc4fb912539638417b49960fe4fdf565a90e1988e5c579895a",
+   "size": 53913540,
+   "at": "files/real-7.a58353700a.pck"
+  },
+  "parts/real-8.pck": {
+   "sha": "baaa053f89be0a5782fca37f0580ec5e67e98e1bbdaed3ba1f06f9167099399b",
+   "size": 52863116,
+   "at": "files/real-8.baaa053f89.pck"
+  },
+  "parts/real-9.pck": {
+   "sha": "214ec8110a5eb849f7f9f6fe1255740ef8de004ec10f572d8cd016826da6f3d0",
+   "size": 94305480,
+   "at": "files/real-9.214ec8110a.pck"
   },
   "parts/sounds.pck": {
    "sha": "1cd1aed5acaa6b91843d53991d3968ec9aff76581a703f7e90d7a83ce218cc0e",
@@ -194,24 +219,24 @@
    "at": "files/things-3.525e882174.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "7f209719ba77dd316bc4626197f21c57670ff2de2ee541c61b8bfe83ee59e5c3",
-   "size": 10423104,
-   "at": "files/voices-0.7f209719ba.pck"
+   "sha": "15d9e3a5b8275a505d842d8e770fb4876622c05a34ca01e712b31039b0f11bbc",
+   "size": 11131708,
+   "at": "files/voices-0.15d9e3a5b8.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "cbb3d0b9d1c6c5598d21ab94ad7963f92c98b13e11df35bd128bfcd0081ef30d",
-   "size": 11847808,
-   "at": "files/voices-1.cbb3d0b9d1.pck"
+   "sha": "517c4bc0bd53a76a944a4f0f522304728ac7f95da5faec104b9a573b72933bc1",
+   "size": 12620864,
+   "at": "files/voices-1.517c4bc0bd.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "0f257fe19becb20497f3ca1d4724ec9780870ccfe008beb2002522f168dc3088",
-   "size": 11482408,
-   "at": "files/voices-2.0f257fe19b.pck"
+   "sha": "b58f4607940f2f4353dd556095b4e3768b60f5094b26a50b34cd4940b0cdbdc6",
+   "size": 12120472,
+   "at": "files/voices-2.b58f460794.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "53679e9cb080cbffdbb0d4bfc5224b084b0c335aea3c43e387dac53cf8d65842",
-   "size": 11223064,
-   "at": "files/voices-3.53679e9cb0.pck"
+   "sha": "e74001155acc7d3de50dfe51fcfcffb880a0f77b344faa5769a898d4da318ea7",
+   "size": 12058532,
+   "at": "files/voices-3.e74001155a.pck"
   }
  }
 }

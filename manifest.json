@@ -1,11 +1,11 @@
 {
- "version": "25.0",
+ "version": "26.0",
  "news": [
-  "Every weapon has a second fire: wheel click, or Y on a controller",
-  "Rotary Cannon: spin it up, let go, 40 bolts in one second",
-  "Long rifle: a flare that sticks, lights the room and burns",
-  "A line under the ammo shows what it costs, and a bar when it is ready",
-  "Your friends and the computer players use it too"
+  "A puzzle in every level from 6 to 19, and a story that runs through all 20",
+  "Kaeli is playable. New Brett. The mayor can be spared, or not",
+  "No more respawning: hold use for 10 seconds to get a friend back up",
+  "Smarter enemies, breakable rooms, a workbench with 36 weapon kits",
+  "New menus and lettering, and an ending you walk yourself"
  ],
  "files": {
   "blood-sugar.exe": {
@@ -14,9 +14,9 @@
    "at": "files/blood-sugar.8c9a206110.exe"
   },
   "blood-sugar.pck": {
-   "sha": "147767bb9691857d9293b9db48ec2c69e64fe3c50606287a86c736f39d33df22",
-   "size": 6940252,
-   "at": "files/blood-sugar.147767bb96.pck"
+   "sha": "f800d59897419b8c581ec80f3bd398fe2add81ba04277641d204119c17ece2db",
+   "size": 7936788,
+   "at": "files/blood-sugar.f800d59897.pck"
   },
   "blood-sugar.x86_64": {
    "sha": "b82e14a8372e07ac58abf333459175bbe2c156e2c66258390dcc7adb4900a535",
@@ -49,29 +49,29 @@
    "at": "files/people-00.980e60a1ba.pck"
   },
   "parts/people-01.pck": {
-   "sha": "34d93b22783eaa4403ac9ea6042aad4bdbcde94d8f94729152695ca84fd6e263",
-   "size": 35272744,
-   "at": "files/people-01.34d93b2278.pck"
+   "sha": "c272298a0cd087909209880148a5bc610b873ef792f9f6fcf318de9e22abb087",
+   "size": 38038688,
+   "at": "files/people-01.c272298a0c.pck"
   },
   "parts/people-02.pck": {
-   "sha": "634e28c217aca21a650f19fb6d928ecb9821be60b1151dbb691212dc3a7e209b",
-   "size": 38863752,
-   "at": "files/people-02.634e28c217.pck"
+   "sha": "23f81f220e9afc177e82aa61ceb7f689fb2a33af73162b1d759ba9e1b40649ea",
+   "size": 38863464,
+   "at": "files/people-02.23f81f220e.pck"
   },
   "parts/people-03.pck": {
-   "sha": "cc4cc765b0139d7f71243afef11a72bee08c6d87067e6bbc00719a8fee003255",
-   "size": 43927576,
-   "at": "files/people-03.cc4cc765b0.pck"
+   "sha": "a69edbc2a4cf5e7e4d2f9830b1bf880c92d81922847f16c0238a6037c4612178",
+   "size": 43745972,
+   "at": "files/people-03.a69edbc2a4.pck"
   },
   "parts/people-04.pck": {
-   "sha": "40f289417c5d2d97c4eae96e84cbdc093dd088bfa2e995c650992b87f633c016",
-   "size": 35049668,
-   "at": "files/people-04.40f289417c.pck"
+   "sha": "0e9187276bac5d63dd9d2e64160cbc075ce1311ad16be7fac95cd7fff835e511",
+   "size": 39708256,
+   "at": "files/people-04.0e9187276b.pck"
   },
   "parts/people-05.pck": {
-   "sha": "b516ab5e6a204fb6cab3210618c8ca0d0311e1a4a4effd7563e865cc666e1f60",
-   "size": 35928232,
-   "at": "files/people-05.b516ab5e6a.pck"
+   "sha": "350821ec12b84c2a734fd63ae55940c2f155b5ac50b8235ba00e88918280d0ab",
+   "size": 38820864,
+   "at": "files/people-05.350821ec12.pck"
   },
   "parts/people-06.pck": {
    "sha": "625da785902f8a12057df0ab6b091263780e91319eec03fd78552b848aea216f",
@@ -79,19 +79,19 @@
    "at": "files/people-06.625da78590.pck"
   },
   "parts/people-07.pck": {
-   "sha": "7db41c7ed5cb377b34c300179918b86bbb8abee30a5182622d0045fb968ed125",
-   "size": 35952680,
-   "at": "files/people-07.7db41c7ed5.pck"
+   "sha": "12a9f9a9d79fe798147202938729a99851cf02ead8ca37d1415979f89cb50735",
+   "size": 46618160,
+   "at": "files/people-07.12a9f9a9d7.pck"
   },
   "parts/people-08.pck": {
-   "sha": "25cb9346f13fabbf0c43ed5d55bfe3e11277be7be30d65f7ff917dc07dec1ff3",
-   "size": 62237304,
-   "at": "files/people-08.25cb9346f1.pck"
+   "sha": "38daa2bbaeac95b58f91ed66b04855a3b938971ae1a6026d45dfd95e903e654e",
+   "size": 65715412,
+   "at": "files/people-08.38daa2bbae.pck"
   },
   "parts/people-09.pck": {
-   "sha": "1693ba2bbefa4828092c1cfa5d5f7d25f1d1d5b0b3e9140c6272f208c30d79ca",
-   "size": 32549288,
-   "at": "files/people-09.1693ba2bbe.pck"
+   "sha": "d99aa6a5edc2e58d14303eb073736a94f7c3c59dc44882aee4a2f567c947b4db",
+   "size": 43536448,
+   "at": "files/people-09.d99aa6a5ed.pck"
   },
   "parts/people-10.pck": {
    "sha": "eb865b5bc63eace040a8c2f093ec80383317d577f06e612dce04cd0c5936dc93",
@@ -99,9 +99,9 @@
    "at": "files/people-10.eb865b5bc6.pck"
   },
   "parts/people-11.pck": {
-   "sha": "ebbe867ba268cbb617c5ecadbf3b11d4e1172f4eacf91b59231d9759a776532c",
-   "size": 24347920,
-   "at": "files/people-11.ebbe867ba2.pck"
+   "sha": "3657865492dfe4c6765d9ac6ea61daed502192df31fb2c6fb6588be261d7ac84",
+   "size": 27141992,
+   "at": "files/people-11.3657865492.pck"
   },
   "parts/people-12.pck": {
    "sha": "1afe2623c1d7b22816a6df0bcfe2ed3de22c46b044ca1315c265d514d9af9618",
@@ -129,54 +129,54 @@
    "at": "files/people-16.34bad403d0.pck"
   },
   "parts/pictures.pck": {
-   "sha": "eda2d41653b848a1facdc58021bcf61e15db73104d8d8a7a7bd61410cee320d0",
-   "size": 83622904,
-   "at": "files/pictures.eda2d41653.pck"
+   "sha": "9c48b49aaee1e38a49d353d37b9b147da583214ad0ee67dfc8c7ee259fcdc7fe",
+   "size": 80380316,
+   "at": "files/pictures.9c48b49aae.pck"
   },
   "parts/sounds.pck": {
-   "sha": "356d88392aacb3e6d2acbd7854f5265687be3c620fd192fd18806ad49527710f",
-   "size": 9728064,
-   "at": "files/sounds.356d88392a.pck"
+   "sha": "1cd1aed5acaa6b91843d53991d3968ec9aff76581a703f7e90d7a83ce218cc0e",
+   "size": 11408232,
+   "at": "files/sounds.1cd1aed5ac.pck"
   },
   "parts/things-0.pck": {
-   "sha": "580a466ae3318d6bc5415bb15d8d73feb73f87c868baa7bb65dfb8dfa5d1d38e",
-   "size": 32688088,
-   "at": "files/things-0.580a466ae3.pck"
+   "sha": "146144033c6a6d6b53f70d23d6c5defdb990b2c7ea82959fe5eba3d821dab73b",
+   "size": 32729144,
+   "at": "files/things-0.146144033c.pck"
   },
   "parts/things-1.pck": {
-   "sha": "69041c1377b2193288d73fb0d528381c2dcf39cfbc7c1c9a112afef44de4ec6a",
-   "size": 51897320,
-   "at": "files/things-1.69041c1377.pck"
+   "sha": "8eb09b7d4d9a9abd53765d911d0e6e979dc89944af0770b15bc9e7f1856669f9",
+   "size": 56999816,
+   "at": "files/things-1.8eb09b7d4d.pck"
   },
   "parts/things-2.pck": {
-   "sha": "69d9ba278200a54c390f329f7ab4bcff1fe579e2277139ec655b71a1d0381b4f",
-   "size": 27768732,
-   "at": "files/things-2.69d9ba2782.pck"
+   "sha": "62931206c9770f38d55a60583594e861d6921579d31c2af3504666836ee5e98d",
+   "size": 38303900,
+   "at": "files/things-2.62931206c9.pck"
   },
   "parts/things-3.pck": {
-   "sha": "88c62f496f37e00147e3df6d9da6f69ec28c7a5f7683695e50472d911e3e1570",
-   "size": 55474868,
-   "at": "files/things-3.88c62f496f.pck"
+   "sha": "525e8821749d0b43701e2501eedc537142f2cc02c174e74fbecfa2f8002e95a7",
+   "size": 57025268,
+   "at": "files/things-3.525e882174.pck"
   },
   "parts/voices-0.pck": {
-   "sha": "2aa9a7d48daccc7f3a31a6cbead4342a7bce907b1994b208816f4b66e7ea9c50",
-   "size": 7430064,
-   "at": "files/voices-0.2aa9a7d48d.pck"
+   "sha": "7f209719ba77dd316bc4626197f21c57670ff2de2ee541c61b8bfe83ee59e5c3",
+   "size": 10423104,
+   "at": "files/voices-0.7f209719ba.pck"
   },
   "parts/voices-1.pck": {
-   "sha": "ca603c18de0c639f5ea60d2a2867ab91900cee0076a5a7f6bb6c77a76cb33d6a",
-   "size": 8898936,
-   "at": "files/voices-1.ca603c18de.pck"
+   "sha": "cbb3d0b9d1c6c5598d21ab94ad7963f92c98b13e11df35bd128bfcd0081ef30d",
+   "size": 11847808,
+   "at": "files/voices-1.cbb3d0b9d1.pck"
   },
   "parts/voices-2.pck": {
-   "sha": "2be811af427277ead46fc0a5c7c9040f50a2359ae22b7718b3edab22e3d99d60",
-   "size": 8324884,
-   "at": "files/voices-2.2be811af42.pck"
+   "sha": "0f257fe19becb20497f3ca1d4724ec9780870ccfe008beb2002522f168dc3088",
+   "size": 11482408,
+   "at": "files/voices-2.0f257fe19b.pck"
   },
   "parts/voices-3.pck": {
-   "sha": "a5471831ebbea5b78ea9ecc1b928df25ff831aa9e073df81182d9da113c27602",
-   "size": 8207412,
-   "at": "files/voices-3.a5471831eb.pck"
+   "sha": "53679e9cb080cbffdbb0d4bfc5224b084b0c335aea3c43e387dac53cf8d65842",
+   "size": 11223064,
+   "at": "files/voices-3.53679e9cb0.pck"
   }
  }
 }

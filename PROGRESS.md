@@ -8,14 +8,42 @@ Rules: plan first, one feature at a time, the game runs at every step, every fea
 | 2 | 9. Sprint, slide, dash | **Done in 23.6** |
 | 3 | Levels 2 to 19 rebuilt, with 3, 4, 6, 7, 8 and 15 | **Level 2 done in 24.1, levels 3 to 5 done in 24.2, with stacked floors. Doors, hand controls and a story in every room of 2 to 5 in 24.3. Levels 6 to 9 done in 24.4. Levels 10 to 12 done in 24.5. Levels 13 to 15 done in 24.6. Levels 16 to 19 done in 24.7, so all of 2 to 19 are done** |
 | 4 | 11. A second fire on every weapon ([plan](https://claude.ai/artifact/Hr7qEq8F6RECkHijs1DUPu)) | **Done in 25.0** |
-| | A new opening for level 1 ([plan](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx), tab "The opening") | **Step one, the first seven scenes, done in 24.8.** Then the seed plant at night, then the three people who saw something |
-| 5 | 1. Toolkit for scripted moments, no cutscenes | Waiting |
-| 6 | 2. One level flows into the next | Waiting |
-| 7 | 5. Every enemy has its own way of behaving | Waiting |
-| 8 | 13. Enemies talk and work as squads | Waiting |
-| 9 | 14. Things that break, things to use, blood | Waiting |
-| 10 | 12. Salvage, upgrades, kits | Waiting |
-| 11 | 16. Mutators | Waiting |
+| | A new opening for level 1 ([plan](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx), tab "The opening") | **First seven scenes done in 24.8, the seed plant in 24.9, the mayor in 26.0** |
+| 5 | 1. Toolkit for scripted moments, no cutscenes | **Done in 26.0** |
+| 6 | 2. One level flows into the next | **Done in 26.0** |
+| 7 | 5. Every enemy has its own way of behaving | **Done in 26.0** |
+| 8 | 13. Enemies talk and work as squads | **Done in 26.0** |
+| 9 | 14. Things that break, things to use, blood | **Done in 26.0** |
+| 10 | 12. Salvage, upgrades, kits | **Done in 26.0** |
+| 11 | 16. Mutators | **Done in 26.0** |
+| | The 14 signature puzzles, one in each level from 6 to 19 ([plan](https://claude.ai/artifact/6kArGKd9kDEJmh8XuLcwiR)) | **Done in 26.0** |
+| | One story through all 20 levels, the walk home and the last scene ([text](https://claude.ai/artifact/KchP2Vy6E169KQomjWYrNx)) | **Done in 26.0** |
+
+## 26.0, 31 December 2026
+
+### Everything on the list in one update
+
+| What | What was checked | Result |
+|---|---|---|
+| Friends are revived, nobody respawns | Ten seconds of holding use. Computer friends do it for you and each other. Everybody down: back to the last save. Alone, with computer friends, and two players. [Picture](evidence/26.0-revive.jpg) | PASS |
+| Feature 1, scripted scenes | 38 scenes in levels 2 to 19. In every one the view stays yours, and what fell stays lying there. [Picture](evidence/26.0-scenes.jpg) | PASS |
+| Feature 2, levels flow into each other | No LEVEL COMPLETE except after the last level. Go back through the gate and the dead still lie where they fell. Alone and two players | PASS |
+| Features 5 and 13, smarter enemies | Cover, reloading out of sight, going round you, calling for help, one move for each kind. Every fight in levels 2 to 19 still ends | PASS |
+| Feature 12, scrap, workbench, 36 kits | Every kit changes what its gun does, never more than two on a gun, never below nothing, kept through a level change and a save. [Pictures](evidence/26.0-workbench.jpg) | PASS |
+| Feature 14, things that break and things to use | All 20 levels: windows, crates, lamps, pipes, drums, bells, pumps. [Pictures](evidence/26.0-things.jpg) | PASS |
+| Feature 16, modifiers | Fast enemies, big heads, low gravity shells, each alone and together. The tank gets 1.4 times as fast, not twice. [Pictures](evidence/26.0-modifiers.jpg) | PASS, with that exception |
+| 14 puzzles, levels 6 to 19 | Each one solved from start to finish, alone and with two players. Both machines agree at the end. [Pictures](evidence/26.0-puzzles.jpg) | PASS |
+| The mayor and Dr. Pruitt | Spare him, shoot him or never meet him: each way changes level 20 and the ending. [Pictures](evidence/26.0-mayor.jpg) | PASS |
+| Seen at the hay bales | The fight starts there, and the seed plant stands open. Not seen: as before | PASS |
+| Kaeli, and Brett's new look | Playable, five in a co-op game, five in a vehicle, her own lines. [Picture](evidence/26.0-heroes.jpg) | PASS |
+| One story, 20 levels | Notes on walls, the orange root that gets thicker, lines from everybody. [Picture](evidence/26.0-root.jpg) | PASS |
+| The walk home and the last scene | From the valve to the last screen: alone, two players, and loaded again halfway from five places. [Pictures](evidence/26.0-ending.jpg) | PASS |
+| Every level can be finished | A test player walks levels 3 to 19 from start to exit | PASS |
+| Something happens every 20 seconds of walking | Longer in level 7 (20.7 s), level 11 (26 s) and level 17 (23.6 s), all three on the way to a lift or a ferry | FAIL in those three |
+
+Also in it: new menus and sharp lettering, the glitches found in all levels, the marker only while Tab is held, new enemy gun sounds, weapons in 13 secret rooms, the elevator at the seed plant, no enemy gets into a safe room any more (some had no door), Danny outside the village office.
+
+Not tested: a real controller, a Steam Deck, a Windows PC, a game over the internet, any sound by ear.
 
 ## 25.0, 31 December 2026
 
